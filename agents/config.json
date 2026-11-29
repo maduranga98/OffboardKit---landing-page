@@ -1,0 +1,5 @@
+{
+  "maxNewPostsPerRun": 1,
+  "maxPostsPerWeek": 5,
+  "minWords": 1200
+}

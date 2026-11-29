@@ -1,4 +1,5 @@
 import { content } from "./content";
+import { agentContent, agentSources } from "./agentPosts.generated";
 
 export type PostIcon =
   | "layers"
@@ -17,7 +18,7 @@ export type PostIcon =
   | "globe"
   | "scroll";
 
-type PostSource = {
+export type PostSource = {
   slug: string;
   /** Search result title (the " | OffboardSet" suffix is added by the layout template). */
   seoTitle: string;
@@ -410,7 +411,10 @@ const sources: PostSource[] = [
   },
 ];
 
-export const posts: Post[] = sources.map((p) => ({
+/** Hand-written article bodies plus agent-written ones (content/agent-posts, via agents:build). */
+export const allContent: Record<string, string> = { ...content, ...agentContent };
+
+export const posts: Post[] = [...agentSources, ...sources].map((p) => ({
   ...p,
-  read: readTime(content[p.slug]),
+  read: readTime(allContent[p.slug]),
 }));

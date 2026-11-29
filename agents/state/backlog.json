@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "notes": "Owned by the Entrepreneur agent. status: queued | drafted | published | rejected | parked. priority: 1 (next) to 3 (later). review: legal means official sources, a 'not legal advice' line and human sign-off. Humans can add, reorder or park items any time.",
+  "items": [
+    {
+      "id": "b01",
+      "slug": "employee-offboarding-email-templates",
+      "primary_keyword": "employee offboarding email template",
+      "type": "template",
+      "priority": 1,
+      "review": "none",
+      "status": "queued",
+      "angle": "Ready-to-send emails: resignation acknowledgement, team announcement, client handover, IT notice, last-day thank-you."
+    },
+    {
+      "id": "b02",
+      "slug": "google-workspace-offboarding-checklist",
+      "primary_keyword": "google workspace offboarding checklist",
+      "type": "how-to",
+      "priority": 1,
+      "review": "none",
+      "status": "queued",
+      "angle": "Suspend vs delete, transferring Drive and Calendar ownership, email forwarding, with steps verified against Google's admin docs."
+    },
+    {
+      "id": "b03",
+      "slug": "microsoft-365-offboarding-checklist",
+      "primary_keyword": "microsoft 365 offboarding checklist",
+      "type": "how-to",
+      "priority": 1,
+      "review": "none",
+      "status": "queued",
+      "angle": "Block sign-in, convert mailbox, OneDrive retention, Teams ownership, license reclaim, verified against Microsoft's docs."
+    },
+    {
+      "id": "b04",
+      "slug": "slack-offboarding-checklist",
+      "primary_keyword": "slack offboarding checklist",
+      "type": "how-to",
+      "priority": 2,
+      "review": "none",
+      "status": "queued",
+      "angle": "Deactivate vs delete, channel and workflow ownership, app tokens, data export, verified against Slack's help center."
+    },
+    {
+      "id": "b05",
+      "slug": "github-offboarding-checklist",
+      "primary_keyword": "github offboarding checklist",
+      "type": "how-to",
+      "priority": 2,
+      "review": "none",
+      "status": "queued",
+      "angle": "Org removal, personal access tokens, SSH and deploy keys, repo and Actions secrets ownership, verified against GitHub docs."
+    },
+    {
+      "id": "b06",
+      "slug": "manager-offboarding-checklist",
+      "primary_keyword": "offboarding checklist for managers",
+      "type": "checklist",
+      "priority": 2,
+      "review": "none",
+      "status": "queued",
+      "angle": "What a line manager owns from notice to day 30, and what to hand to HR and IT."
+    },
+    {
+      "id": "b07",
+      "slug": "employee-offboarding-uk",
+      "primary_keyword": "employee offboarding uk",
+      "type": "guide",
+      "priority": 2,
+      "review": "legal",
+      "status": "queued",
+      "angle": "UK final pay, holiday pay, P45, notice and records, using gov.uk and Acas as sources."
+    },
+    {
+      "id": "b08",
+      "slug": "employee-offboarding-australia",
+      "primary_keyword": "employee offboarding australia",
+      "type": "guide",
+      "priority": 3,
+      "review": "legal",
+      "status": "queued",
+      "angle": "Final pay, accrued leave, separation certificate, using Fair Work Ombudsman and ATO as sources."
+    },
+    {
+      "id": "b09",
+      "slug": "offboarding-metrics-kpis",
+      "primary_keyword": "offboarding metrics",
+      "type": "guide",
+      "priority": 2,
+      "review": "none",
+      "status": "queued",
+      "angle": "Time-to-revoke access, checklist completion, asset recovery, knowledge-transfer coverage, with formulas and no invented benchmarks."
+    },
+    {
+      "id": "b10",
+      "slug": "offboarding-checklist-google-sheets-template",
+      "primary_keyword": "offboarding checklist google sheets",
+      "type": "template",
+      "priority": 2,
+      "review": "none",
+      "status": "queued",
+      "angle": "How to build a working offboarding tracker in Sheets, where it breaks down, and when to move to software."
+    },
+    {
+      "id": "b11",
+      "slug": "layoff-offboarding-checklist",
+      "primary_keyword": "layoff offboarding checklist",
+      "type": "checklist",
+      "priority": 3,
+      "review": "legal",
+      "status": "queued",
+      "angle": "Running mass exits fairly and securely; notice obligations only from official sources."
+    },
+    {
+      "id": "b12",
+      "slug": "former-employee-data-retention-gdpr",
+      "primary_keyword": "employee data retention after leaving gdpr",
+      "type": "guide",
+      "priority": 3,
+      "review": "legal",
+      "status": "queued",
+      "angle": "What to keep, what to delete and when, using ICO and EU sources."
+    },
+    {
+      "id": "b13",
+      "slug": "hibob-alternatives",
+      "primary_keyword": "hibob alternatives offboarding",
+      "type": "comparison",
+      "priority": 3,
+      "review": "none",
+      "status": "queued",
+      "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures."
+    },
+    {
+      "id": "b14",
+      "slug": "gusto-alternatives",
+      "primary_keyword": "gusto alternatives offboarding",
+      "type": "comparison",
+      "priority": 3,
+      "review": "none",
+      "status": "queued",
+      "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures."
+    }
+  ]
+}

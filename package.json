@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "npm run pdfs:build",
+    "prebuild": "npm run agents:build && npm run pdfs:build",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
@@ -12,7 +12,10 @@
     "seo:check": "node scripts/seo-check.mjs",
     "generate:og": "node scripts/generate-og.mjs",
     "pdfs:build": "node scripts/generate-checklist-pdfs.mjs",
-    "checklists:check": "node scripts/validate-checklists.mjs"
+    "checklists:check": "node scripts/validate-checklists.mjs",
+    "agents:gsc": "node scripts/agents/gsc-pull.mjs",
+    "agents:build": "node scripts/agents/build-agent-posts.mjs",
+    "agents:check": "node scripts/agents/build-agent-posts.mjs && node scripts/agents/validate-agent-posts.mjs"
   },
   "dependencies": {
     "next": "16.2.4",
