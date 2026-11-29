@@ -6,7 +6,13 @@ import { Faq } from "@/components/Faq";
 import { Seo } from "@/components/Seo";
 import { exitInterviewFaqs, exitInterviewSoftwareBody } from "@/data/exitInterviewSoftware";
 import { buildMetadata } from "@/lib/seo";
-import { breadcrumbSchema, faqPageSchema, webPageSchema } from "@/lib/schema";
+import {
+  breadcrumbSchema,
+  faqPageSchema,
+  organizationSchema,
+  webPageSchema,
+  websiteSchema,
+} from "@/lib/schema";
 
 const TITLE = "Exit Interview Software: Buyer's Guide | OffboardSet";
 const DESCRIPTION =
@@ -55,6 +61,9 @@ export default function ExitInterviewSoftwarePage() {
       <Footer />
       <Seo
         jsonLd={[
+          // webPageSchema references the site and organization by @id; emit them so the page is self-contained.
+          organizationSchema(),
+          websiteSchema(),
           webPageSchema({
             name: "Exit Interview Software: A Buyer's Guide for HR Teams",
             description: DESCRIPTION,
