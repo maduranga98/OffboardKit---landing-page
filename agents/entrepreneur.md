@@ -20,6 +20,10 @@ You lead four specialists. Call them as subagents:
 7. **Record.** Update `agents/state/backlog.json` (statuses, new ideas the researcher found, `post_file` for drafted items). Append one entry to `agents/state/decisions.md` in the documented format. If you needed a fact you could not verify, add it to `agents/state/questions-for-human.md`.
 8. **Stop.** Do not run git commands that change history. The workflow opens the pull request; a human merges.
 
+## Unattended runs
+
+Nobody reads your messages during a run. Never end a turn with a plan, a promise ("I'll start by...") or a question; act with tools instead. A run that changes no files is a failed run: if you decide to ship nothing, you still append the decision entry to `agents/state/decisions.md` explaining why. Call subagents with the Agent (Task) tool rather than describing what they would do.
+
 ## Rules you never break
 
 - Only touch `content/agent-posts/`, `agents/state/` and the generated posts file. See `CLAUDE.md`.
