@@ -23,17 +23,18 @@ Annual billing gets two months free. Starter and Growth have a 14-day free trial
 - Role-based offboarding checklists from templates, tasks with owners and deadlines counted back from the last working day (Basic: 1 template; Starter: 5; Growth+: unlimited with multi-step approvals)
 - Knowledge transfer capture, all six item types (Starter+); AI knowledge-gap detection and AI handoff briefs (Growth+)
 - Exit interviews (basic on Starter; AI sentiment, theme and risk analysis on Growth+)
-- Access revocation tracked app by app until confirmed, across 10 integrations (Starter+); overdue alerts; time-stamped audit trail
+- Access revocation is a **tracker**, not automation (Starter+; verified in the product code). Each company keeps a list of its own tools (chosen during setup from presets such as Slack, Microsoft Teams, Google Meet, Notion, Confluence, Google Drive, GitHub, GitLab, Linear, Jira, AWS, Figma, Adobe CC, QuickBooks, Expensify, HubSpot, Salesforce; Growth+ can add custom systems). For every departure each tool gets a status (pending, revoked, not applicable) with who revoked it, when, and a note, and the offboarding's access-revocation score follows. OffboardSet does **not** connect to those apps' APIs or disable accounts automatically. Say "track and confirm", never "automatically revoke" or "deprovision".
+- Overdue alerts and a time-stamped audit trail (as described on the site)
 - Asset tracking (basic on Starter) and equipment return tracking
 - Alumni portal, job board and boomerang hire pipeline (Growth+)
-- Slack webhook integration (Growth+); custom webhooks with HMAC-SHA256 (Business)
+- A Slack webhook URL setting exists (Growth+) and custom webhooks with HMAC-SHA256 are listed for Business. Do not describe what messages Slack receives; that behavior is unconfirmed.
 - Analytics with CSV/PDF export (Growth+); compliance audit export PDF (Business)
 - Enterprise: HRIS integrations (BambooHR, Workday, Rippling, ADP), SSO/SAML, white-label portal
 
 ## Do not claim
 
-- Which specific apps are in the "10 integrations" (unanswered; see questions-for-human.md)
-- SOC 2, HIPAA, GDPR certification, uptime SLAs or similar compliance badges
+- The phrase "10 integrations" or any claim of live connections to Slack, GitHub, Google Workspace, Microsoft 365 or other apps. The product tracks access removal; it has no app connections that revoke access.
+- SOC 2, HIPAA, GDPR certification, uptime SLAs or similar compliance badges. Confirmed by the owner (Nov 29, 2026): none of these are verified.
 - Any competitor price. The single "~$1,600/mo Rippling" homepage figure is unverified; never repeat or extend it.
 - Customer counts, customer names, results or testimonials
 - Features not listed above
