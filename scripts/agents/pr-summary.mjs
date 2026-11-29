@@ -21,6 +21,9 @@ const changed = status
   .split("\n")
   .filter(Boolean)
   .map((line) => line.slice(3).trim());
+if (changed.length === 0 && process.env.AGENT_SESSION) {
+  console.log("::warning::The agents produced no changes. Open the 'Agent transcript' step to see what they did and why.");
+}
 const changedPosts = new Set(changed.filter((f) => /^content\/agent-posts\/.+\.md$/.test(f)).map((f) => f.split("/").pop()));
 const posts = loadAgentPosts().filter((p) => changedPosts.has(p.file));
 const needsLegal = posts.some((p) => p.data.review === "legal");

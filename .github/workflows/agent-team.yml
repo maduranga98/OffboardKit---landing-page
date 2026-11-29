@@ -71,12 +71,29 @@ jobs:
 
             Steer from the human for this run (may be empty): ${{ github.event.inputs.focus }}
 
+            This is an unattended run: nobody will read your messages or answer questions. Never end your turn with a plan,
+            a statement of intent or a question. Keep working with tools through every step of the loop until you have either
+            written a post that passes the gate or recorded why not, and have appended your entry to agents/state/decisions.md.
+
             Finish by running `node scripts/agents/build-agent-posts.mjs` and `node scripts/agents/validate-agent-posts.mjs`
             and fix every error. Do not commit, push or run git commands that change history; the workflow opens the pull request.
           claude_args: |
             --model ${{ vars.AGENT_MODEL || 'claude-sonnet-5-5' }}
             --max-turns 120
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Task,Agent,Bash(node scripts/agents/*),Bash(ls:*),Bash(mkdir:*),Bash(mv:*),Bash(rm content/agent-posts/*)"
+
+      - name: Agent transcript
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        run: node scripts/agents/transcript.mjs "$RUNNER_TEMP/claude-execution-output.json"
+
+      - name: Upload agent execution log
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-execution-log
+          path: ${{ runner.temp }}/claude-execution-output.json
+          if-no-files-found: ignore
+          retention-days: 7
 
       - name: Guard (agents may only touch content and state)
         run: |
