@@ -19,7 +19,7 @@ Create `content/agent-posts/<slug>.md`. The file name must equal the slug. Use t
 slug: employee-offboarding-email-templates
 title: "Employee Offboarding Email Templates: 9 Ready-to-Send Examples"
 seo_title: "Employee Offboarding Email Templates"
-description: "120 to 160 characters that say what the reader gets and for whom."
+description: "120 to 155 characters that say what the reader gets and for whom."
 excerpt: "One or two sentences for the blog card, 60 to 220 characters."
 tag: Templates
 icon: message
