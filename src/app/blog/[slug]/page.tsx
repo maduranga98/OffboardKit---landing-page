@@ -5,8 +5,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { BlogThumb, BlogCard } from "@/components/Blog";
 import { ArticleBody } from "@/components/ArticleBody";
-import { posts, type Post } from "@/data/posts";
-import { content } from "@/data/content";
+import { allContent, posts, type Post } from "@/data/posts";
 import { Seo } from "@/components/Seo";
 import { ChecklistView } from "@/components/checklist/ChecklistView";
 import { ChecklistExtras } from "@/components/checklist/ChecklistExtras";
@@ -78,7 +77,7 @@ export default async function BlogPostPage({ params }: Props) {
   const post = posts.find((p) => p.slug === slug);
   if (!post) notFound();
   const { icon, gradient, tag, title, date, updated, read } = post;
-  const body = content[slug];
+  const body = allContent[slug];
   const checklist = checklistByPostSlug[slug];
   // Article FAQs first, then the checklist's own; same question text is only listed once.
   const articleFaqs = extractFaqs(body);
