@@ -39,7 +39,7 @@ export const plans: Plan[] = [
       "Basic exit interviews",
       "All 6 knowledge transfer item types",
       "Asset tracking (basic)",
-      "Access revocation (10 integrations)",
+      "Access revocation tracker",
       "Email & in-app notifications",
       "Remove OffboardSet branding",
     ],

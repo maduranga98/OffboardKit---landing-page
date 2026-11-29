@@ -8,7 +8,7 @@ export const homeFaqs: FaqItem[] = [
   },
   {
     q: "How does OffboardSet handle access revocation and IT security during offboarding?",
-    a: "OffboardSet tracks access revocation app by app until each removal is confirmed. Overdue alerts fire when a task is late, every step is time-stamped in an audit trail, and equipment returns are tracked, which reduces the risk of lingering logins. Starter includes access revocation across 10 integrations, and Growth adds a Slack webhook integration.",
+    a: "OffboardSet tracks access revocation app by app until each removal is confirmed. You list the tools each leaver used, remove access in each one, and mark it revoked with who did it and when. Overdue alerts fire when a task is late, every step is time-stamped in an audit trail, and equipment returns are tracked, which reduces the risk of lingering logins. Starter includes the access revocation tracker, and Growth adds a Slack webhook integration.",
   },
   {
     q: "What's included in an employee offboarding checklist?",
@@ -32,7 +32,7 @@ export const pricingFaqs: FaqItem[] = [
   },
   {
     q: "What's included in the Starter plan vs. the Growth plan?",
-    a: "Starter ($29 per month) covers up to 50 employees and 3 users, with unlimited offboardings, 5 templates, basic exit interviews, basic asset tracking and access revocation across 10 integrations. Growth ($79 per month) covers up to 200 employees and 10 users and adds unlimited templates, multi-step approvals, AI exit analysis, the full alumni portal, boomerang hire pipeline, analytics and a full audit trail.",
+    a: "Starter ($29 per month) covers up to 50 employees and 3 users, with unlimited offboardings, 5 templates, basic exit interviews, basic asset tracking and the access revocation tracker. Growth ($79 per month) covers up to 200 employees and 10 users and adds unlimited templates, multi-step approvals, AI exit analysis, the full alumni portal, boomerang hire pipeline, analytics and a full audit trail.",
   },
   {
     q: "Can I switch plans as my company grows?",
