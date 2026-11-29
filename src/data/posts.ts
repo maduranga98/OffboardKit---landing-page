@@ -104,7 +104,7 @@ const sources: PostSource[] = [
     slug: "employee-offboarding-multiple-locations",
     seoTitle: "Multi-Location Employee Offboarding Process",
     description:
-      "Learn how multi-location organizations can standardize employee offboarding while accounting for local rules, time zones, systems, and team responsibilities.",
+      "Learn how multi-location companies can standardize employee offboarding while accounting for local rules, time zones, systems, and team responsibilities.",
     tag: "Workflow",
     icon: "globe",
     gradient: "from-teal/25 to-navy/80",

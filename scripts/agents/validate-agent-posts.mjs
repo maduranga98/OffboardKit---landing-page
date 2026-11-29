@@ -55,8 +55,8 @@ for (const { file, data, body } of posts) {
   if (data.seo_title && (data.seo_title.length < 20 || data.seo_title.length > 46)) {
     err(`seo_title is ${data.seo_title.length} chars (need 20-46; " | OffboardSet" is appended)`);
   }
-  if (data.description && (data.description.length < 120 || data.description.length > 160)) {
-    err(`description is ${data.description.length} chars (need 120-160)`);
+  if (data.description && (data.description.length < 120 || data.description.length > 155)) {
+    err(`description is ${data.description.length} chars (need 120-155; seo:check allows 155 max)`);
   }
   if (data.excerpt && (data.excerpt.length < 60 || data.excerpt.length > 220)) {
     err(`excerpt is ${data.excerpt.length} chars (need 60-220)`);
