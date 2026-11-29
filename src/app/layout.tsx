@@ -1,20 +1,26 @@
 import type { Metadata, Viewport } from "next";
-import { DM_Serif_Display, DM_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const dmSerifDisplay = DM_Serif_Display({
+// Self-hosted (latin subset, SIL OFL; see src/app/fonts/*-OFL.txt) so builds never depend on
+// fonts.googleapis.com. Same families, weights and CSS variables as the previous next/font/google setup.
+const dmSerifDisplay = localFont({
   variable: "--font-dm-serif-display",
-  weight: ["400"],
-  style: ["normal", "italic"],
-  subsets: ["latin"],
+  src: [
+    { path: "./fonts/dm-serif-display-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/dm-serif-display-latin-400-italic.woff2", weight: "400", style: "italic" },
+  ],
   display: "swap",
 });
 
-const dmSans = DM_Sans({
+const dmSans = localFont({
   variable: "--font-dm-sans",
-  subsets: ["latin"],
   // Only the weights the UI uses: 400 body, 500 buttons/labels, 600 strong text.
-  weight: ["400", "500", "600"],
+  src: [
+    { path: "./fonts/dm-sans-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/dm-sans-latin-500-normal.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/dm-sans-latin-600-normal.woff2", weight: "600", style: "normal" },
+  ],
   display: "swap",
 });
 
