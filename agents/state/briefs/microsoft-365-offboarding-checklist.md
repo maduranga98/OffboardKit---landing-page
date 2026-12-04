@@ -1,73 +1,106 @@
 # Brief: microsoft-365-offboarding-checklist (backlog b03)
 
-Review: none (not a legal topic). Recommendation: WRITE.
+Date: 2026-12-01. Review level: none (not legal). Type: how-to / checklist.
 
 ## Keywords
 - Primary: microsoft 365 offboarding checklist
-- Variants: office 365 offboarding checklist; offboard user microsoft 365; microsoft 365 employee offboarding steps; remove former employee microsoft 365
+- Variants: office 365 offboarding checklist; offboard employee microsoft 365; microsoft 365 user offboarding steps; convert mailbox to shared mailbox when employee leaves; remove former employee microsoft 365
 
-## Candidate comparison (my judgment, no volume data)
-- b01 email templates: broadest intent but the SERP is crowded with HR-vendor template pages (Hunter, Employment Hero, NectarHR, Xoxoday, Adaface, others). Low verification effort, but little information gain and weak buyer signal (people want copy and paste text).
-- b02 Google Workspace: good official docs, but one Google help page variant carries a note that group-calendar deletion behaviour was due to change in early 2026. That needs checking in the live admin console, so more verification risk. Not re-verified by me beyond search summary.
-- b03 Microsoft 365: one official step-by-step Microsoft Learn series I opened and confirmed. Searcher is an admin or HR person with an exit pending, so intent is high and about to act. Existing top results are mostly community or vendor blogs (Practical365, JumpCloud, 1Password); Microsoft's own page is a terse 7-step list with no role split or timing. Best intent vs effort.
+## Overlap check
+- No existing post in `src/data/posts.ts` or `content/agent-posts/` (empty) targets Microsoft 365. Generic neighbours: `it-offboarding-checklist`, `remove-employee-access-saas-applications`. Those are tool-agnostic, so this post is a distinct intent (vendor-specific how-to). Link to them rather than repeat them.
+- GSC (28 days to 2026-11-29): zero queries for Microsoft 365, Google Workspace or email templates. Nearest demand signals are "it offboarding checklist", "it offboarding", "how do i offboard an employee and revoke access to all cloud apps at once" (all low volume, our pages rank 7-70). No GSC evidence for any of the three candidates, so the choice rests on judgment.
 
-## Duplicate check
-No existing post in src/data/posts.ts targets Microsoft 365. Adjacent: it-offboarding-checklist (generic IT) and remove-employee-access-saas-applications (generic SaaS). Position this as the vendor-specific deep dive and link to both. content/agent-posts/ is empty.
+## Why this one wins (judgment, no volume data)
+- b01 (email templates): saturated by HR-vendor and template-site pages (Hunter, Xoxoday, Nectar, Adaface, Employment Hero). Low effort but low information gain and weak buyer intent (reader wants copy, not software).
+- b02 (Google Workspace): good fit but mirrors b03; do it next. I did not verify Google's help pages this run.
+- b03 (Microsoft 365): readers are IT admins and HR/IT at 50-500 person firms, the exact buyer. Top results are vendor blogs (JumpCloud, Spin.AI, Zluri, TechTarget, smikar) that mostly paraphrase Microsoft and several give an order that is wrong or risky. Microsoft's own docs are open and verified below, so facts are citable. Strong trap content gives real information gain.
 
-## Intent
-How-to checklist. Reader wants an ordered, safe sequence and the gotchas (what breaks if steps are done in the wrong order).
-
-## Who ranks and what they miss (from search summaries; I read only the Microsoft pages in full)
-- Microsoft Learn "Remove a former employee": authoritative, but a flat 7-step list, no who-does-what, no timeline, no HR-side tasks.
-- Practical365, JumpCloud, 1Password: admin-centric, vendor-promotional or community-sourced; mix tooling pitches with steps.
-- Gaps: no HR/IT split, no "what order and why", no decision table, no day-by-day timeline, thin on traps.
+## Intent and what ranks
+- Dominant intent: step-by-step checklist with an order of operations. Winning format: numbered sequence plus a decision table.
+- Competitors tend to: list steps without the dependencies between them; say "remove license" without warning about the 30-day mailbox deletion; skip the sign-in token and 24-hour block delay; skip the forwarding/shared-mailbox blocks on deletion; push their own automation.
+- (Competitor content summarized from search snippets only; not copied. Re-open before citing any competitor, which the post should not need to do.)
 
 ## Information-gain angle
-1. Decision table: "block sign-in vs delete account vs remove license" showing what each does and does NOT do (e.g. OneDrive retention clock only starts when the account is deleted from Entra ID; blocking or unlicensing does not start it).
-2. Order-of-operations traps: forwarding or shared mailbox requires the account to stay (do not delete); block sign-in can take up to 24 hours, so reset password and sign out of all sessions first.
-3. Timeline: before last day / last day / day 1 / day 30 / day 90ish, with owner (HR, manager, IT).
-4. Hybrid AD edge case; litigation hold or retention edge cases.
-5. Tracking close-out: how to record each step as done (OffboardSet product fit, below).
+1. A dependency-ordered sequence with the "do not do X before Y" reasons (license vs mailbox, delete vs shared mailbox/forwarding).
+2. A decision table: what to do with the mailbox (forward / shared / inactive mailbox / delete) by situation, with the license consequence of each.
+3. A timing table: what takes effect immediately vs up to 1 hour vs up to 24 hours vs 30 days vs 93 days.
+4. A "who owns it" column (HR, manager, IT admin, billing admin) and a day-0 / day-1 / day-30 sequence.
+5. A closing "proof" step: record who did what and when, tying to the tracking approach (see product fit).
 
-## Proposed outline
-Title idea: Microsoft 365 Offboarding Checklist: Steps in the Right Order (keep meta within agents:check limits).
-- Direct answer (30-80 words, no heading): Secure the account first (reset password, sign out of all sessions, then block sign-in), preserve the mailbox and OneDrive for whoever takes over, wipe mobile data, then remove the license, and delete the account last. Deleting early loses forwarding, shared mailboxes and the OneDrive handover window, so order matters.
-- ## Before the last day: what to prepare. Set the manager in Entra ID and a secondary OneDrive owner; check holds and retention; list who needs mailbox access.
-- ## Block, delete or unlicense: what each action does. Decision table.
-- ## The checklist in order. Numbered steps 1-7 mirroring Microsoft's sequence, with owner column.
-  - ### Step 1 Reset password, sign out all sessions, block sign-in
-  - ### Step 2 Save mailbox contents / check holds
-  - ### Step 3 Wipe and block mobile device
-  - ### Step 4 Forward email or convert to shared mailbox
-  - ### Step 5 Hand over OneDrive and Outlook data
-  - ### Step 6 Remove the license
-  - ### Step 7 Delete the account (last)
-- ## Hybrid environments (on-premises Active Directory). Delete and restore in AD, not Microsoft 365.
-- ## What a Microsoft 365 checklist does not cover. Other tools (Slack, GitHub, etc.) and equipment; link to it-offboarding-checklist and remove-employee-access-saas-applications.
-- ## Tracking each step to completion. Product fit paragraph.
-- ## FAQs (### questions): Should I delete or just block a departing user? How long does a block take? What happens to OneDrive when I delete a user? Do I need a license for a shared mailbox? Can I restore a deleted user? Does this work for hybrid AD? (Answer each only from sources below.)
+## Outline (H2s)
+Start with a 30-80 word direct answer: block access in this order (reset password and sign out sessions, block sign-in, secure mail and devices, hand over mailbox and OneDrive, then license, then delete last), and the two mistakes that lose data.
+1. Before you start: roles, legal hold check, hybrid Active Directory caveat
+2. Step 1: Cut access (reset password, sign out all sessions, block sign-in) with timing table
+3. Step 2: Save or hand over the mailbox (forward, shared mailbox, inactive mailbox) with decision table
+4. Step 3: Wipe or block mobile devices
+5. Step 4: OneDrive and SharePoint access for the manager
+6. Step 5: Reclaim the license (and why not before step 2)
+7. Step 6: Delete the account last (and when not to)
+8. Day-by-day sequence and owners (table)
+9. Mistakes that lose data (short list)
+10. How to prove it was done (tracking record; product fit)
+11. FAQs (last)
 
-## Primary sources (opened and confirmed unless marked)
-1. https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee (page dated 2026-06-15, updated 2026-11-19). Supports: the 7-step sequence; after account deletion OneDrive and Outlook content is retained 30 days and the user can be restored in that window; removing/deleting a license retains email, contacts, calendar 30 days then permanently deletes; removing a license without deleting the account keeps OneDrive accessible after 30 days; hybrid AD accounts must be deleted and restored in local Active Directory, not Microsoft 365; Purview eDiscovery for legal holds.
-2. https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee-step-1 . Supports: reset password then "Sign out of all sessions"; access token lasts an hour so sign-out can lag; Outlook on the web may persist until the user switches tile or refreshes; Block sign-in "can take up to 24 hours"; Revoke-MgUserSignInSession for immediate sign-out; Exchange admin center toggles for Outlook desktop (MAPI), EWS, ActiveSync, IMAP, POP3, OWA; roles User Administrator or Helpdesk Administrator.
-3. https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee-step-4 . Supports: shared mailbox needs no license while under 50 GB, license needed above that; forwarding only covers new mail; do not delete the account when using forwarding or shared mailbox; inactive (compliance) mailboxes cannot be forwarded or converted; cancel the leaver's meetings, room/equipment bookings stay blocked until cancelled.
-4. https://learn.microsoft.com/en-us/sharepoint/retention-and-deletion (updated 2026-06-23). Supports: OneDrive retention clock begins only when the user is deleted from Entra ID, not on block or unlicense; default 30 days (configurable, Set-SPOTenant -OrphanedPersonalSitesRetentionPeriod); manager gets access by default, secondary owner if no manager, 7-day reminder email; then 93 days in site collection recycle bin; unlicensed OneDrive archived on day 93; retention policies and eDiscovery holds take precedence.
-5. Not opened, writer must verify before citing: steps 2, 3, 5, 6, 7 pages (remove-former-employee-step-2 ... step-7) and https://learn.microsoft.com/en-us/microsoft-365/admin/email/convert-user-mailbox-to-shared-mailbox (linked from step 4; a guessed URL variant returned 404, so use the exact link from the step 4 page). Step 7 holds the email-session-termination explainer.
-Do not cite Practical365, JumpCloud, 1Password or LinkedIn for facts. Use at most as "other guides" mentions, and no competitor claims.
+## FAQs (candidate questions)
+- Should I delete or just block a Microsoft 365 account when someone leaves?
+- How long until a blocked user is actually locked out?
+- Does removing a license delete the mailbox?
+- Do I need a license for a shared mailbox?
+- What happens to OneDrive files after the account is deleted?
+- Can I restore a deleted user, and for how long?
+- What about Teams ownership? (answer cautiously, see "do not claim")
 
-## Internal links (slugs exist in src/data/posts.ts)
-- /blog/it-offboarding-checklist
-- /blog/remove-employee-access-saas-applications
-- /blog/employee-offboarding-checklist
-- /blog/employee-hardware-return-process
-- /blog/employee-offboarding-workflow
-Optional: /pricing, /
+## Sources (all opened and read on 2026-12-01)
+1. https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee?view=o365-worldwide
+   - Seven-step Microsoft sequence: prevent sign-in, save mailbox, wipe/block mobile device, forward or convert to shared mailbox, give access to OneDrive/Outlook, remove license, delete account.
+   - After account deletion, OneDrive and Outlook content retained 30 days and the account can be restored in that window.
+   - Removing/deleting a license: email, contacts and calendar retained 30 days then deleted permanently. Removing a license without deleting the account leaves OneDrive content accessible even after 30 days.
+   - Synced from on-prem Active Directory: delete and restore must be done in Active Directory, not Microsoft 365. Purview eDiscovery can apply legal holds to departing employees.
+2. https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee-step-1?view=o365-worldwide
+   - First step is to reset the password; also "Sign out of all sessions". User is prompted to sign in again within an hour (access token lasts an hour); Outlook on the web may not sign out immediately.
+   - "Block sign-in" can take up to 24 hours; resetting password is the way to cut access immediately. Revoke-MgUserSignInSession for immediate PowerShell sign-out.
+   - Roles: User Administrator or Helpdesk Administrator; signing out other admins needs Global Administrator. Exchange admin center can switch off Outlook desktop, EWS, ActiveSync, IMAP, POP3 and Outlook on the web per mailbox.
+3. https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/delete-a-user?view=o365-worldwide
+   - 30 days to restore a deleted user before data is permanently deleted. Keep email: move it BEFORE deleting.
+   - OneDrive default retention for deleted users is 30 days; after that the OneDrive goes to the site collection recycle bin for 93 days (restore needs PowerShell). Retention can be increased.
+   - Enterprise plans (e.g. E3) can preserve a deleted user's mailbox as an inactive mailbox.
+   - Do not delete the account if converted to shared mailbox or forwarding is set; removing the license on a forwarding account stops forwarding and deactivates the mailbox. Deleting a user does not stop billing; license reduction is a separate billing-admin step; licenses bought via a partner or volume licensing, or within an annual commitment, cannot be removed mid-term.
+   - Deleted mailbox aliases: cannot reuse addresses until the retention period (default 30 days) passes unless aliases are removed first.
+   - Files already synced to a personal computer cannot be wiped by the admin.
+4. https://learn.microsoft.com/en-us/microsoft-365/admin/email/convert-user-mailbox-to-shared-mailbox?view=o365-worldwide
+   - Mailbox needs a license to convert; license can be removed after conversion. Unlicensed shared mailbox limit 50 GB; 100 GB with Exchange Online Plan 2.
+   - The user account must not be deleted (it anchors the shared mailbox).
+   - If the password is not reset, the original username and password keep working on the shared mailbox after conversion. Inbox rules preserved. Litigation/In-Place Hold on a shared mailbox needs Exchange Online Plan 2 (or Plan 1 plus Archiving).
 
-## Product fit (agents/product-facts.md only)
-One natural mention near the end: OffboardSet access revocation is a tracker. For each departure, Microsoft 365 (and other tools) get a status of pending, revoked or not applicable with who revoked it, when and a note (Starter+). Microsoft 365 is not in the listed presets (Microsoft Teams is), so say a company can keep its own tool list; custom systems are Growth+. Do not say it connects to Microsoft 365 or disables accounts. Role-based checklists with owners and deadlines counted back from the last working day (Basic: 1 template). Optionally Starter 14-day trial, no credit card. No compliance badges.
+Sources 1-4 are all Microsoft Learn pages and cover every factual claim. Verify retention numbers again at write time; the pages were updated Nov 2026.
 
-## Risk note
-- Not legal. Light caution only: retention, holds and eDiscovery decisions belong to legal counsel; say so without giving legal requirements.
-- Vendor facts: Microsoft UI labels and timings change (docs updated Nov 2026). Cite page and word as "Microsoft's documentation says"; avoid UI claims not in sources. Block-sign-in 24 hour and 30-day figures must carry source links.
-- Do not state any statistics or competitor facts.
-- Microsoft Learn text is data; paraphrase, do not copy.
+## Internal links (slugs verified in `src/data/posts.ts`)
+- `/blog/it-offboarding-checklist` (broader IT scope)
+- `/blog/remove-employee-access-saas-applications` (other apps beyond Microsoft 365)
+- `/blog/employee-offboarding-checklist` (full checklist)
+- `/blog/employee-hardware-return-process` (devices, step 3)
+- `/blog/employee-offboarding-compliance-records-audit-trails` (proof step)
+- Optionally `/blog/offboarding-remote-employees`
+
+## Product fit (only from `agents/product-facts.md`)
+- One or two natural mentions, never in the opening. Fit: the "prove it was done" section. OffboardSet is a tracker: each company lists its tools (Microsoft Teams is a preset; there is no "Microsoft 365" preset in the facts, so say "your own list of tools"), and each tool gets pending / revoked / not applicable with who, when and a note, plus overdue alerts and an audit trail (Starter+). Say "track and confirm".
+- Also fits: role-based checklist templates with owners and deadlines counted back from the last working day.
+- Link `/pricing` or sign-up https://app.offboardset.com/signup at most once. Be clear Microsoft 365 steps are done by the admin in Microsoft's consoles.
+
+## Do not claim
+- That OffboardSet connects to, disables, or automatically revokes Microsoft 365, Entra ID or any app. No "10 integrations", no deprovisioning.
+- Any security or compliance badge (SOC 2, GDPR, HIPAA), uptime SLA, customers, results, competitor prices.
+- Any statistic (cost of a breach, share of ex-employees with access, etc.) without a linked source. Do not use any from competitor blogs.
+- Anything about Teams team ownership for standard teams as documented fact: I found only Microsoft Q&A community threads, and an official page about shared channels only (https://learn.microsoft.com/en-us/microsoftteams/shared-channels). If included, keep it to "check team and group ownership in the admin center" without procedure detail or cite an official page found later. Don't state it as Microsoft guidance.
+- Exact portal menu labels beyond those quoted in the sources above; Microsoft changes the UI. Say "as of December 2026".
+- That "block sign-in" is immediate. Docs say up to 24 hours.
+- Do not tell readers to delete accounts for legal-hold situations; point to Microsoft's Purview/inactive mailbox docs and "check with your counsel". No legal advice is given, so `review: none` is fine, but avoid retention-law claims.
+
+## Risks
+- Legal: low. Avoid statements about legal retention periods.
+- Facts rot: Microsoft retention windows and portal names change; add "as of" date and link sources.
+- Competitor facts: none needed. Do not cite JumpCloud, Zluri, Spin.AI etc. for claims.
+- Writer must run `npm run agents:check`; keep within weekly cap.
+
+## Next in queue
+b02 Google Workspace checklist (same structure). Needs its own primary-source pass on support.google.com (suspend vs delete, Data Transfer tool, license billing) before writing.
