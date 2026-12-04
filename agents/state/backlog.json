@@ -30,8 +30,9 @@
       "type": "how-to",
       "priority": 1,
       "review": "none",
-      "status": "queued",
-      "angle": "Block sign-in, convert mailbox, OneDrive retention, Teams ownership, license reclaim, verified against Microsoft's docs."
+      "status": "drafted",
+      "angle": "Block sign-in, convert mailbox, OneDrive retention, Teams ownership, license reclaim, verified against Microsoft's docs.",
+      "post_file": "content/agent-posts/microsoft-365-offboarding-checklist.md"
     },
     {
       "id": "b04",
