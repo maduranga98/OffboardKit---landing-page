@@ -19,7 +19,7 @@
       "type": "how-to",
       "priority": 1,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Suspend vs delete, transferring Drive and Calendar ownership, email forwarding, with steps verified against Google's admin docs.",
       "post_file": "content/agent-posts/google-workspace-offboarding-checklist.md"
     },
@@ -30,7 +30,7 @@
       "type": "how-to",
       "priority": 1,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Block sign-in, convert mailbox, OneDrive retention, Teams ownership, license reclaim, verified against Microsoft's docs.",
       "post_file": "content/agent-posts/microsoft-365-offboarding-checklist.md"
     },
@@ -51,8 +51,9 @@
       "type": "how-to",
       "priority": 2,
       "review": "none",
-      "status": "queued",
-      "angle": "Org removal, personal access tokens, SSH and deploy keys, repo and Actions secrets ownership, verified against GitHub docs."
+      "status": "drafted",
+      "angle": "Org removal, personal access tokens, SSH and deploy keys, repo and Actions secrets ownership, verified against GitHub docs.",
+      "post_file": "content/agent-posts/github-offboarding-checklist.md"
     },
     {
       "id": "b06",
@@ -143,6 +144,36 @@
       "review": "none",
       "status": "queued",
       "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures."
+    },
+    {
+      "id": "b15",
+      "slug": "offboarding-checklist-for-engineers",
+      "primary_keyword": "offboarding checklist for engineers",
+      "type": "checklist",
+      "priority": 3,
+      "review": "none",
+      "status": "queued",
+      "angle": "Cloud, GitHub, secrets and SSH with AWS/GCP official docs; keep distinct from b05."
+    },
+    {
+      "id": "b16",
+      "slug": "shared-accounts-and-service-credentials-offboarding",
+      "primary_keyword": "shared accounts offboarding",
+      "type": "how-to",
+      "priority": 3,
+      "review": "none",
+      "status": "queued",
+      "angle": "Rotating shared logins, API keys and service accounts when someone leaves, vendor docs per tool."
+    },
+    {
+      "id": "b17",
+      "slug": "offboarding-access-review-audit-evidence",
+      "primary_keyword": "offboarding access review evidence",
+      "type": "guide",
+      "priority": 3,
+      "review": "none",
+      "status": "queued",
+      "angle": "What to record to prove access removal; check overlap with the audit-trails post."
     }
   ]
 }
