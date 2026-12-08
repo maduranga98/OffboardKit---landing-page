@@ -74,3 +74,17 @@ Only 3 titles are proposed. lowCtr contained 4 rows, and two are the same page.
 **Recommendation.** Rework the title, intro and FAQs of workday-alternatives and lumos-alternatives, which hold roughly 4,670 of the 9,142 impressions at positions 7 to 12 with zero clicks.
 
 Not stuck on data: the published list has 26 hand-written posts in src/data/posts.ts and no agent posts in content/agent-posts. No earlier metrics report existed.
+
+## 2026-12-08 (GSC 2026-11-09 to 2026-12-06; byDate ends Dec 5)
+
+**Totals and trend.** 13 clicks, 9,432 impressions. byDate has 27 days: first 14 (Nov 9-22) 6 clicks, 5,260 impressions (376/day); last 13 (Nov 23-Dec 5) 7 clicks, 4,172 impressions (321/day). Impressions per day down about 15% after the Nov 12-16 spike; clicks flat. 13 clicks is noise.
+
+**Winners.** employee-offboarding-process 3 clicks (pos 47.2), knowledge-transfer-template 3 (pos 36.5), employee-hardware-return-process 2 (pos 19.1). One click each: boomerang, cost-of-bad, compliance-audit-trails, policy-template, enboarder-alternatives. The file has no query-level clicks, so best queries are unknown. All top queries show 0 clicks.
+
+**Striking distance (hand-written pages, so edits go to a human).** Nearly all of it is workday-alternatives (2,729 impressions, pos 12.6, 0 clicks): "workday alternatives" 1,332 imp pos 11.4; "workday blog alternatives" 441 pos 9.0; "workday competitors for mid-market" 162 pos 8.7. lumos-alternatives: "lumos.com alternatives" 1,018 imp pos 6.7, 0 clicks. Small ones: "offboarding system" 33 imp pos 24.6, "it offboarding" 26 pos 28.7, "hardware collection during employee offboarding" 12 pos 29.9.
+
+**Cannibalization.** "offboarding software" (best-employee-offboarding-software 75.1, home 56, choose-offboarding-workflow-software 63.3); "best offboarding software" (that post 31.6, home 34.9, /blog 22.9); "employee offboarding software" (post 61.6, home 40.7); "it offboarding checklist" ranks employee-offboarding-checklist (67.9) instead of it-offboarding-checklist.
+
+**New-post signal.** Thin. No striking-distance query points to a topic we lack. The two agent posts (microsoft-365 and google-workspace offboarding checklists) have no rows in the file yet. Nothing here justifies a new post on its own.
+
+**Recommendation.** A human should retitle workday-alternatives and lumos-alternatives (about 4,000 impressions at pos 6-13, 0 clicks); the earlier proposed titles still apply.
