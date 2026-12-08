@@ -19,7 +19,7 @@
       "type": "how-to",
       "priority": 1,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Suspend vs delete, transferring Drive and Calendar ownership, email forwarding, with steps verified against Google's admin docs.",
       "post_file": "content/agent-posts/google-workspace-offboarding-checklist.md"
     },
@@ -30,7 +30,7 @@
       "type": "how-to",
       "priority": 1,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Block sign-in, convert mailbox, OneDrive retention, Teams ownership, license reclaim, verified against Microsoft's docs.",
       "post_file": "content/agent-posts/microsoft-365-offboarding-checklist.md"
     },
@@ -41,8 +41,9 @@
       "type": "how-to",
       "priority": 2,
       "review": "none",
-      "status": "queued",
-      "angle": "Deactivate vs delete, channel and workflow ownership, app tokens, data export, verified against Slack's help center."
+      "status": "drafted",
+      "angle": "Deactivate vs delete, channel and workflow ownership, app tokens, data export, verified against Slack's help center.",
+      "post_file": "content/agent-posts/slack-offboarding-checklist.md"
     },
     {
       "id": "b05",
