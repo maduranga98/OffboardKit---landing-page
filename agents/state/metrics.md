@@ -1,5 +1,44 @@
 # Metrics
 
+## 2026-12-09 (GSC 2026-11-10 to 2026-12-07)
+
+**Totals and trend.** 13 clicks, 9,413 impressions. byDate ends 12-06 (27 days), so I compared Nov 10-23 (14 days) with Nov 24-Dec 6 (13 days). Impressions 5,242 vs 4,171, down 14% per day (374 to 321). Clicks 6 vs 7, which is noise. Impressions peaked on Nov 14 (806) and have been flat at about 250-500 since.
+
+**Winners (by clicks).** All single digits, so indicative only. The file has no per-page query breakdown for these.
+1. knowledge-transfer-template: 3 clicks, pos 36.8 (best listed query "knowledge transfer checklist", 28 imp, pos 31.2).
+2. employee-hardware-return-process: 2 clicks, pos 20.3.
+3. employee-offboarding-process: 2 clicks, pos 47.2.
+4. Tie at 1: homepage, boomerang-employees (pos 5.8), cost-of-bad-employee-offboarding (pos 4.6, 9 imp), compliance-records-audit-trails (pos 10.9), policy-template, enboarder-alternatives.
+
+**Striking distance (all 0 clicks).**
+1. "workday alternatives" (workday-alternatives, pos 11.5, 1,341 imp): put the exact phrase in the title and first H2; add a comparison table.
+2. "workday competitors" (pos 17.1, 201): add a "Workday competitors" H2.
+3. "workday alternative" (pos 19, 184): use the singular in one heading.
+4. "workday competitors for mid-market" (pos 8.6, 150): add a mid-market FAQ.
+5. "replacing workday for companies that do not need enterprise hr" (pos 8.6, 44): FAQ.
+6. "alternatives to workday for companies under 1,000 employees" (pos 9.4, 39): FAQ.
+7. "lumos alternatives" and "lumos competitors" (lumos-alternatives, pos 15.3 and 16.8, 28 each): put both phrases in H2s.
+8. "best offboarding software" (/blog, pos 23.2, 45): link /blog prominently to best-employee-offboarding-software.
+9. "offboarding system" (best-employee-offboarding-software, pos 24.9, 34): add a definition paragraph.
+10. "it offboarding" (it-offboarding-checklist, pos 28.7, 26): add an overview section.
+
+**Weak titles (human applies; verify counts against the posts).**
+- lumos-alternatives ("lumos.com alternatives", 917 imp, pos 6.5). seo_title: "Lumos Alternatives: Offboarding Options Compared". Description: "Compare Lumos alternatives for offboarding and access removal. See what each does well and which fits your team size."
+- workday-alternatives ("workday blog alternatives", 440 imp, pos 9; "workday competitors for mid-market", 150, pos 8.6). seo_title: "Workday Alternatives for Mid-Market Teams". Description: "Looking for Workday alternatives or competitors? Compare options for mid-market companies without enterprise HR overhead."
+- enboarder-alternatives (104 imp, pos 3, 0 clicks). Check the live snippet first. seo_title: "Enboarder Alternatives: Offboarding-First Options". Description: "Compare Enboarder alternatives that cover offboarding, access removal and exit tasks."
+
+**Cannibalization.**
+- "offboarding software": best-employee-offboarding-software (76.1), homepage (57.1), choose-offboarding-workflow-software (63.3).
+- "best offboarding software": best-employee-offboarding-software (32.2), homepage (36.3), /blog (23.2).
+- "employee offboarding software": best-employee-offboarding-software (61.9), homepage (40.9).
+All rank poorly. Make best-employee-offboarding-software the canonical target for internal links.
+
+**Suggested new topics (supporting posts, not duplicates).** Demand is concentrated on Workday and Lumos, which already have pages, so edits beat new posts there. Candidate posts: a Workday offboarding guide for companies under 1,000 employees, and a standalone "what is an offboarding system" explainer. Both need sources and product-facts review. The two agent posts (Microsoft 365 and Google Workspace checklists) do not appear in the pages list yet.
+
+**Recommendation.** Have a human apply the title, description and FAQ edits to workday-alternatives and lumos-alternatives, which hold about 4,000 impressions at positions 6-12 with zero clicks.
+
+Caveat: 13 clicks is too few to judge CTR. Impressions are enough to show where demand sits.
+
 ## 2026-12-01 (GSC 2026-11-02 to 2026-11-29)
 
 **Totals and trend.** 13 clicks, 9,202 impressions. First 14 days: 5 clicks, 5,222 impressions. Last 14 days: 8 clicks, 3,980 impressions. Impressions fell 24% (peak 806 on Nov 14, likely a transient spike); clicks are up but are single digits, so not meaningful.
@@ -39,6 +78,7 @@ All rank poorly, so consolidating internal links to best-employee-offboarding-so
 **Recommendation.** Rewrite the title and description on workday-alternatives and lumos-alternatives, which together hold about 4,600 impressions at positions 7-12 with zero clicks.
 
 Caveat: 9,202 impressions is enough to see where impressions concentrate, but 13 clicks is too few to judge CTR changes. Also the site has no agent posts yet (content/agent-posts is empty), so all analysis is of hand-written posts.
+
 ## 2026-11-30 (evening run), data 2026-11-01 to 2026-11-28
 
 **Totals and trend.** 13 clicks, 9,142 impressions. First 14 days: 5 clicks, 4,800 impressions. Last 14 days: 8 clicks, 4,342 impressions. Impressions fell about 10% after a spike on Nov 12-16 (peak 806 on Nov 14). Clicks are too few to call a trend. Impressions are plentiful, but clicks are tiny, so treat click conclusions as noise.
