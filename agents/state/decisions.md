@@ -22,3 +22,9 @@ Entry format:
 **Decision:** Write b02 google-workspace-offboarding-checklist: admin-task intent, official Google sources, nothing equivalent in existing posts. Weekly cap not an issue (no earlier agent posts).
 **Rejected:** b03 (queued next, same intent), b01 (commodity templates, weakest differentiation). Editing Workday/Lumos posts is out of scope for agents.
 **Result:** Draft written, fact-checker passed it after removing eight unsupported claims (e.g. Google "recommends" deleting, Sites/Classroom, flexible-plan proration). Suspend billing, 36-hour transfer limit, 20-day windows verified. The GitLab runbook and token-revocation steps were dropped as unconfirmable. Next: b03 Microsoft 365. Human action suggested: refresh Workday/Lumos/Enboarder titles (see agents/state/metrics.md).
+
+## 2026-12-10 evening
+**Standup:** Analyst (GSC 2026-11-11 to 12-08): 14 clicks, 9,774 impressions, impressions down 13%. Striking distance is the Workday cluster (about 800 impressions at pos 8-10) on a hand-written page; it suggests a mid-market supporting post and human title rewrites for Workday and Lumos. Researcher picked b05 GitHub (eight verified official docs, real information gain), runner-up b04 Slack. Mild disagreement: analyst favors a Workday support post; no verified facts exist for that without competitor claims, so it is queued as b19.
+**Decision:** Ship b05 `github-offboarding-checklist` (admin how-to, official sources, extends the vendor series). `review: none`.
+**Rejected:** b04 Slack (thin, pages unverified), b01 templates (no primary sources, crowded), b09 metrics (no sources). Title edits to hand-written posts are out of scope.
+**Result:** Draft written and fact-checked, verdict pass. The fact-checker removed one unsupported SSH-key action and fixed one misattributed citation. Marked b02 and b03 published; added b15-b19 to the backlog. For a human: apply the Workday, Lumos and Enboarder title suggestions in agents/state/metrics.md.

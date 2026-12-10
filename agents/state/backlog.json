@@ -19,7 +19,7 @@
       "type": "how-to",
       "priority": 1,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Suspend vs delete, transferring Drive and Calendar ownership, email forwarding, with steps verified against Google's admin docs.",
       "post_file": "content/agent-posts/google-workspace-offboarding-checklist.md"
     },
@@ -30,7 +30,7 @@
       "type": "how-to",
       "priority": 1,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Block sign-in, convert mailbox, OneDrive retention, Teams ownership, license reclaim, verified against Microsoft's docs.",
       "post_file": "content/agent-posts/microsoft-365-offboarding-checklist.md"
     },
@@ -51,8 +51,9 @@
       "type": "how-to",
       "priority": 2,
       "review": "none",
-      "status": "queued",
-      "angle": "Org removal, personal access tokens, SSH and deploy keys, repo and Actions secrets ownership, verified against GitHub docs."
+      "status": "drafted",
+      "angle": "Org removal, personal access tokens, SSH and deploy keys, repo and Actions secrets ownership, verified against GitHub docs.",
+      "post_file": "content/agent-posts/github-offboarding-checklist.md"
     },
     {
       "id": "b06",
@@ -143,6 +144,56 @@
       "review": "none",
       "status": "queued",
       "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures."
+    },
+    {
+      "id": "b15",
+      "slug": "jira-confluence-offboarding-checklist",
+      "primary_keyword": "jira confluence offboarding checklist",
+      "type": "how-to",
+      "priority": 2,
+      "review": "none",
+      "status": "queued",
+      "angle": "Atlassian docs; Jira and Confluence are preset tracker tools."
+    },
+    {
+      "id": "b16",
+      "slug": "notion-offboarding-checklist",
+      "primary_keyword": "notion offboarding checklist",
+      "type": "how-to",
+      "priority": 2,
+      "review": "none",
+      "status": "queued",
+      "angle": "Workspace ownership transfer rules from Notion help center."
+    },
+    {
+      "id": "b17",
+      "slug": "aws-iam-offboarding-checklist",
+      "primary_keyword": "aws iam offboarding checklist",
+      "type": "how-to",
+      "priority": 2,
+      "review": "none",
+      "status": "queued",
+      "angle": "AWS IAM docs; high-risk access for technical admins."
+    },
+    {
+      "id": "b18",
+      "slug": "offboarding-handoff-hr-to-it",
+      "primary_keyword": "hr it offboarding handoff",
+      "type": "guide",
+      "priority": 2,
+      "review": "none",
+      "status": "queued",
+      "angle": "Role-by-role split of who asks and who confirms, tied to the tracker."
+    },
+    {
+      "id": "b19",
+      "slug": "workday-alternatives-mid-market",
+      "primary_keyword": "workday competitors for mid-market",
+      "type": "comparison",
+      "priority": 2,
+      "review": "none",
+      "status": "queued",
+      "angle": "Supporting post for workday-alternatives (about 800 impressions at pos 8-10); product-facts only, no competitor claims."
     }
   ]
 }
