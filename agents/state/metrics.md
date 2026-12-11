@@ -1,5 +1,26 @@
 # Metrics
 
+## 2026-12-07 (GSC 2026-11-08 to 2026-12-05)
+
+**Totals and trend.** 13 clicks, 9,695 impressions. First 14 days: 6 clicks, 5,329 impressions. Last 14: 7 clicks, 4,366 impressions. Impressions down 18% after the Nov 12-16 spike; clicks flat and too few to read.
+
+**Winners (clicks, indicative only).** employee-offboarding-process 3 (pos 47), knowledge-transfer-template 3 (pos 36.5), employee-hardware-return-process 2 (pos 19.1), then 1 each: boomerang-employees (pos 6), cost-of-bad-offboarding, compliance-records, policy-template, enboarder-alternatives. No query in the file has a click, so best queries cannot be attributed. Biggest impression pages: workday-alternatives 2,753 (pos 12.8), best-employee-offboarding-software 1,596 (pos 53.8), lumos-alternatives 1,388 (pos 8.3).
+
+**Striking distance.** Workday cluster dominates: "workday alternatives" (1,335 imp, pos 11.5), "workday blog alternatives" (441, pos 9), "workday competitors" (198, pos 17.3), "workday alternative" (188, pos 21.2), "workday competitors for mid-market" (172, pos 8.7). Actions: query-matching intro and H2s plus a comparison table; FAQs for the mid-market, under-1,000-employee and scale-up phrasings. "lumos competitors" (29, pos 17.2) and "lumos alternatives" (28, pos 15.6): add to H2s and an FAQ. "it offboarding" (29, pos 27.5): overview section. "best offboarding software" on /blog (47, pos 22.9): link to the canonical page.
+
+**Agent-post topics.** Both existing agent posts (microsoft-365 and google-workspace offboarding checklists) have no rows in the file, so no performance data yet. Slack, GitHub, manager checklist and email templates: no demand signal. The only match is one query naming Okta, Google Workspace, Slack, GitHub and AWS (4 imp, pos 4.8, on it-offboarding-checklist). Too small to justify posts. A Slack/GitHub deprovisioning post could support it-offboarding-checklist and remove-employee-access-saas-applications, but that is a judgment call, not data-backed. "it offboarding checklist" (149 imp, pos 68.1) lands on the generic checklist, not the IT one.
+
+**Weak titles (human applies).**
+- lumos-alternatives (1,109 imp on "lumos.com alternatives", pos 6.8, 0 clicks). seo_title: "Lumos Alternatives: Options Compared for Offboarding". Description: "Compare Lumos alternatives for offboarding and access removal. See what each does well and which fits your team size."
+- workday-alternatives ("workday blog alternatives" 441 imp, pos 9). seo_title: "Workday Alternatives for Mid-Market Teams". Description: "Compare Workday competitors for mid-market companies that do not need enterprise HR overhead."
+- enboarder-alternatives (143 imp, pos 3): check the live snippet first. seo_title: "Enboarder Alternatives: Offboarding-First Options". Description: "Compare Enboarder alternatives that cover offboarding, access removal and exit tasks."
+
+**Cannibalization.** "offboarding software": homepage (56.2), best-employee-offboarding-software (74.7), choose-offboarding-workflow-software (63.3). "best offboarding software": best-employee-offboarding-software (31.5), homepage (34.9), /blog (22.9), exit-interview-software (79.8). "employee offboarding software": homepage and best-employee-offboarding-software. "offboarding system": best-employee-offboarding-software and offboarding-remote-employees. Fix: point internal links at best-employee-offboarding-software.
+
+**Recommendation.** Apply the title, intro and FAQ rewrite to workday-alternatives and lumos-alternatives, which hold most impressions at positions 7-12 with zero clicks.
+
+Caveat: 13 clicks is too few for CTR conclusions. Stuck: the Workday and Lumos clusters still show zero clicks on thousands of impressions, same as the 12-01 report. I have not checked whether the earlier title proposals were applied.
+
 ## 2026-12-01 (GSC 2026-11-02 to 2026-11-29)
 
 **Totals and trend.** 13 clicks, 9,202 impressions. First 14 days: 5 clicks, 5,222 impressions. Last 14 days: 8 clicks, 3,980 impressions. Impressions fell 24% (peak 806 on Nov 14, likely a transient spike); clicks are up but are single digits, so not meaningful.
@@ -75,38 +96,44 @@ Only 3 titles are proposed. lowCtr contained 4 rows, and two are the same page.
 
 Not stuck on data: the published list has 26 hand-written posts in src/data/posts.ts and no agent posts in content/agent-posts. No earlier metrics report existed.
 
-## 2026-12-08 (evening run, GSC 2026-11-09 to 2026-12-06)
+## 2026-12-05 (GSC 2026-11-06 to 2026-12-03)
 
-**Totals and trend.** 14 clicks, 9,675 impressions. First 14 days (Nov 9-22): 6 clicks, 5,260 impressions. Last 14 (Nov 23-Dec 6): 8 clicks, 4,415 impressions. Impressions down 16% after the Nov 12-16 spike (peak 806). Clicks are single digits, so no click trend can be claimed.
+**Totals and trend.** 13 clicks, 9,475 impressions. First 14 days (Nov 6-19): 6 clicks, 5,447 impressions. Last 14 days (Nov 20-Dec 3): 7 clicks, 4,028 impressions. Impressions down 26% after the Nov 12-16 spike (peak 806 on Nov 14); a Dec 3 uptick to 492 is the highest since. Clicks are too few to read as a trend.
 
-**Winners.** employee-offboarding-process 3 clicks (pos 47.2); knowledge-transfer-template 3 (pos 36.9); employee-hardware-return-process 2 (pos 20.3); 1 click each: home, boomerang (pos 5.8), cost-of-bad (10 imp), compliance-records, policy-template, enboarder-alternatives (pos 3.4). The file has no clicked queries, so best queries are not attributable.
-
-**Requested topics.**
-- Slack/GitHub: one query only, "how do you deprovision a leaver across okta, google workspace, slack, github and aws in one workflow?" (4 imp, it-offboarding-checklist). Too small to act on. The two agent posts (Microsoft 365, Google Workspace) have no rows in the file yet.
-- Offboarding metrics/KPIs: no queries at all.
-- Templates: "knowledge transfer template" 35 imp pos 61.6, "knowledge transfer checklist" 28 pos 31.2, "knowledge handoff template" 15 pos 39.3; "it offboarding checklist template" 4 imp. Policy-template has 70 imp, 1 click.
+**Winners (by clicks).** The file has no per-page query breakdown, so best queries can only be matched from topQueries, and none of those have clicks.
+1. employee-offboarding-process: 3 clicks, 349 imp, pos 47.6 (queries "employee offboarding" pos 81, "offboarding process" pos 83).
+2. knowledge-transfer-template: 3 clicks, 264 imp, pos 36.3 ("knowledge transfer template" pos 59.9, "knowledge transfer checklist" pos 31).
+3. employee-hardware-return-process: 2 clicks, 177 imp, pos 19.9.
+4. Tied at 1 click: boomerang-employees (pos 5.1), cost-of-bad-employee-offboarding (10 imp, pos 4.7), compliance-records-audit-trails (pos 10.1), policy-template (pos 24.5), enboarder-alternatives (pos 3).
+Winners rank poorly, so the clicks are probably incidental.
 
 **Striking distance.**
-1. workday alternatives (pos 11.5, 1,342 imp): put the exact phrase in the intro and first H2, add a comparison table.
-2. workday blog alternatives (9.0, 441): no action beyond the title fix.
-3. workday competitors (17.5, 206): add a "Workday competitors" H2.
-4. workday alternative (19.9, 187): use the singular in a heading.
-5. workday competitors for mid-market (8.7, 164): add a FAQ.
-6. replacing workday without enterprise HR (8.6, 45): add a FAQ.
-7. offboarding system (best-employee-offboarding-software, 24.9, 34): add the phrase to a heading.
-8. lumos competitors (17.2, 29) and lumos alternatives (15.3, 28): add to H2s.
-9. it offboarding (28.7, 26): add an overview section.
-10. best offboarding software (/blog, 23.2, 48): link to the canonical software post.
+1. "workday alternatives" (workday-alternatives, pos 11.7, 1,313 imp): put the exact phrase in the H1 intro and add a comparison table.
+2. "workday blog alternatives" (pos 9, 443): odd query; fixed by the title change below.
+3. "workday competitors" (pos 19.1, 196): add a short "Workday competitors" section.
+4. "workday competitors for mid-market" (pos 8.9, 191): add a mid-market H2 and FAQ.
+5. "workday alternative" (pos 23.3, 179): use the singular in a heading.
+6. "replacing workday for companies that do not need enterprise hr" (pos 8.7, 46): add FAQ.
+7. "alternatives to workday for companies under 1,000 employees" (pos 9.4, 37): add FAQ.
+8. "it offboarding" (it-offboarding-checklist, pos 23, 32): add an overview section. Supporting post idea below.
+9. "lumos alternatives" (pos 16.5, 28) and "lumos competitors" (pos 17.2, 27): add to Lumos page H2s.
+10. "remote employee offboarding" (offboarding-remote-employees, pos 21.6, 14): too small; watch.
 
-**Weak titles (human applies).**
-- lumos-alternatives (1,018 imp, pos 6.7): "Lumos Alternatives: Options Compared for Offboarding" / "Compare Lumos alternatives for offboarding and access removal, and see which fits your team size." Check any option count against the post.
-- workday-alternatives (441 and 164 imp): "Workday Alternatives for Mid-Market Teams" / "Workday alternatives and competitors for mid-market companies that do not need enterprise HR overhead."
-- enboarder-alternatives (129 imp, pos 3.2, 0 clicks): check the live snippet first; "Enboarder Alternatives: Offboarding-First Options" / "Compare Enboarder alternatives that cover offboarding, access removal and exit tasks."
+**Relevance to new posts.** Two agent posts now exist (google-workspace-offboarding-checklist, microsoft-365-offboarding-checklist). Neither appears in the pages list yet, so no data on them; check next run. They are natural supporting posts for "it offboarding" (pos 23): link both from it-offboarding-checklist and employee-offboarding-checklist, which is where "it offboarding checklist" (pos 68.8) currently lands. No other striking-distance query justifies a new post; the Workday and Lumos queries are served by existing pages.
 
-**Cannibalization.** "offboarding software": best-employee-offboarding-software (75.8), home (57.3), choose-offboarding-workflow-software (63.3). "best offboarding software": that post, home, /blog, exit-interview-software. "employee offboarding software": home, best post, choose post. "it offboarding checklist": employee-offboarding-checklist (67.9) outranks it-offboarding-checklist (49.8 on 5 imp); "offboarding system": best post and remote-employees. Fix: link internally to best-employee-offboarding-software as canonical.
+**Weak titles (human applies; verify against the posts).**
+- lumos-alternatives ("lumos.com alternatives", 1,281 imp, pos 7). seo_title: "Lumos Alternatives for Offboarding (Compared)". Description: "Compare Lumos alternatives for offboarding and access removal. See what each does well and which fits your team size."
+- workday-alternatives ("workday blog alternatives", 443 imp, pos 9; "workday competitors for mid-market", 191, pos 8.9). seo_title: "Workday Alternatives for Mid-Market Teams". Description: "Compare Workday alternatives and competitors for mid-market companies that do not need enterprise HR overhead."
+- enboarder-alternatives (172 imp, pos 2.8, 0 clicks). Check the live snippet before rewriting. seo_title: "Enboarder Alternatives: Offboarding-First Options". Description: "Compare Enboarder alternatives that cover offboarding, access removal and exit tasks."
+Only three pages, since lowCtr has four rows across three pages.
 
-**Stuck.** best-employee-offboarding-software (1,574 imp, pos 54.4), employee-offboarding-checklist (453 imp, pos 62.3), bamboohr-alternatives (216 imp, pos 65) and workday-alternatives (2,759 imp, pos 12.8) all have zero clicks.
+**Cannibalization.**
+- "offboarding software": best-employee-offboarding-software (73.9), homepage (56.3), choose-offboarding-workflow-software (63.3).
+- "best offboarding software": best-employee-offboarding-software (31.4), homepage (38.5), /blog (22.4).
+- "employee offboarding software": best-employee-offboarding-software (60.9), homepage (43.9).
+- "offboarding software"-type queries are also split from "it offboarding checklist", which lands on employee-offboarding-checklist rather than it-offboarding-checklist.
+All rank poorly; make best-employee-offboarding-software the internal-link target.
 
-**Recommendation.** A human should apply the title and description rewrites to workday-alternatives and lumos-alternatives (about 4,060 impressions at pos 8-13, zero clicks). Agents cannot edit src/data/posts.ts.
+**Recommendation.** Apply the title and description changes to workday-alternatives and lumos-alternatives, which hold 2,739 and 1,566 impressions at positions 13.1 and 7.9 with zero clicks.
 
-Caveat: 14 clicks is too few to judge CTR changes.
+Caveat: 9,475 impressions shows where visibility concentrates, but 13 clicks cannot support CTR conclusions. Earlier runs overlap this window, so these are not independent samples.
