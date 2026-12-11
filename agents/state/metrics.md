@@ -132,3 +132,25 @@ All rank poorly; make best-employee-offboarding-software the internal-link targe
 **Recommendation.** Apply the title and description changes to workday-alternatives and lumos-alternatives, which hold 2,739 and 1,566 impressions at positions 13.1 and 7.9 with zero clicks.
 
 Caveat: 9,475 impressions shows where visibility concentrates, but 13 clicks cannot support CTR conclusions. Earlier runs overlap this window, so these are not independent samples.
+
+## 2026-12-11 (GSC 2026-11-12 to 2026-12-09)
+
+**Totals and trend.** 15 clicks, 9,763 impressions. First 14 days (Nov 12-25): 9 clicks, 5,241 impressions. Last 14 (Nov 26-Dec 9): 6 clicks, 4,522 impressions. Impressions down 14%; clicks too few to read. Windows overlap earlier reports.
+
+**Winners (clicks).** knowledge-transfer-template 4 (pos 36.8), employee-hardware-return-process 2 (pos 19.9), employee-offboarding-process 2 (pos 46), then 1 each: homepage, boomerang-employees (pos 6.8), cost-of-bad-employee-offboarding, compliance-records, policy-template, enboarder-alternatives, google-workspace-offboarding-checklist. No query row has a click, so best queries are unattributable. Likely incidental.
+
+**Agent posts.** google-workspace-offboarding-checklist: 1 click, 33 imp, pos 9.5 (first agent-post click; no query row). microsoft-365-offboarding-checklist: 10 imp, pos 20.8. slack and github checklists are in content/agent-posts but have no rows (backlog status "drafted", not necessarily live). No query in the file matches Slack, GitHub or the other queued backlog topics (UK/Australia offboarding, email templates, manager checklist, Sheets template), so there is no demand signal for them either way. Sample far too small to judge the two live posts.
+
+**Striking distance (top, all workday-alternatives unless noted).** "workday alternatives" 1,365 imp pos 11.4; "workday blog alternatives" 416, pos 9; "workday competitors" 241, pos 17.4; "workday alternative" 195, pos 15.8; "workday competitors for mid-market" 128, pos 8.4. Action for all: exact phrases in intro and H2s, comparison table, FAQs. Others: "lumos alternatives" 32, pos 15.1 and "lumos competitors" 32, pos 16.9 (add to H2s and an FAQ); "it offboarding" 32, pos 28.3 on it-offboarding-checklist (overview section, link from the Google Workspace and Microsoft 365 posts); "best offboarding software" on /blog, 45, pos 25.5 (link to best-employee-offboarding-software); "knowledge transfer checklist" 28, pos 30 (add that phrase as an H2); "exit interview software" 72, pos 28.3 (strengthen page intro).
+
+**Weak titles (human applies).**
+- lumos-alternatives ("lumos.com alternatives", 742 imp, pos 6.3). seo_title: "Lumos Alternatives for Offboarding (Compared)". Description: "Compare Lumos alternatives for offboarding and access removal and see which fits your team size."
+- workday-alternatives ("workday blog alternatives" 416 imp, pos 9; mid-market 128, pos 8.4). seo_title: "Workday Alternatives for Mid-Market Teams". Description: "Compare Workday alternatives and competitors for mid-market companies without enterprise HR overhead."
+- enboarder-alternatives (74 imp, pos 3.2). Check live snippet first. seo_title: "Enboarder Alternatives: Offboarding-First Options". Description: "Compare Enboarder alternatives that cover offboarding, access removal and exit tasks."
+- Homepage "offboard" (58 imp, pos 9.2): leave.
+
+**Cannibalization.** "offboarding software": homepage (59.6), best-employee-offboarding-software (77.9), choose-offboarding-workflow-software (63.3). "best offboarding software": best-employee-offboarding-software (33.1), homepage (37.2), /blog (25.5). "employee offboarding software": best-employee-offboarding-software (63.5), homepage (43.7). "offboarding system": best-employee-offboarding-software (25.5), offboarding-remote-employees (56.9). "it offboarding checklist" lands on employee-offboarding-checklist (67.2), not it-offboarding-checklist (46). All rank poorly.
+
+**Recommendation.** A human should apply the Workday and Lumos title and intro changes (proposed in four consecutive reports, with no change in the data), and the next agent post should wait until Slack and GitHub drafts have shown any impressions.
+
+Caveat: 15 clicks is noise for CTR. Stuck: workday/lumos pages still show 0 clicks on roughly 4,500 impressions at positions 6-12.
