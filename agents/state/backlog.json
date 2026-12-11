@@ -41,8 +41,9 @@
       "type": "how-to",
       "priority": 2,
       "review": "none",
-      "status": "queued",
-      "angle": "Deactivate vs delete, channel and workflow ownership, app tokens, data export, verified against Slack's help center."
+      "status": "drafted",
+      "angle": "Deactivate vs delete, channel and workflow ownership, app tokens, data export, verified against Slack's help center.",
+      "post_file": "content/agent-posts/slack-offboarding-checklist.md"
     },
     {
       "id": "b05",
