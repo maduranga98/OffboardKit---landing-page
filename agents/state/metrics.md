@@ -80,20 +80,14 @@ Caveat: 9,202 impressions is enough to see where impressions concentrate, but 13
 10. "hardware collection during employee offboarding" (employee-hardware-return-process, pos 29.3, 10 imp): too small, so watch it.
 
 **Weak titles (human applies).**
-- lumos-alternatives ("lumos.com alternatives", 1,737 imp, 0 clicks, pos 6.7). seo_title: "Lumos Alternatives: 7 Options Compared (2026)". Description: "Compare Lumos alternatives for offboarding and access removal. See what each does well and which fits your team size." Verify the option count against the post.
-- workday-alternatives (456 imp, pos 9.1). seo_title: "Workday Alternatives for Mid-Market Teams". Description: "Looking for Workday alternatives or competitors? Compare options for mid-market companies without enterprise HR overhead."
-- enboarder-alternatives (239 imp, pos 2.4, 0 clicks on the query). Position is very high with no clicks, so check the live snippet and title before rewriting. seo_title: "Enboarder Alternatives: Offboarding-First Options". Description: "Compare Enboarder alternatives that cover offboarding, access removal and exit tasks."
+- lumos-alternatives ("lumos.com alternatives", 823 imp, pos 6.4). seo_title: "Lumos Alternatives for Offboarding and Access Removal". Description: "Compare Lumos alternatives for offboarding and access removal, and see which fits your team size."
+- workday-alternatives (431 and 140 imp). seo_title: "Workday Alternatives for Mid-Market Teams". Description: "Looking for Workday alternatives or competitors? Compare options for mid-market companies without enterprise HR overhead."
+- enboarder-alternatives (91 imp, pos 2.9, 0 clicks). Check the live snippet first. seo_title: "Enboarder Alternatives: Offboarding-First Options". Description: "Compare Enboarder alternatives that cover offboarding, access removal and exit tasks."
+- Homepage ("offboard", 53 imp, pos 9.2): small, leave.
 
-Only 3 titles are proposed. lowCtr contained 4 rows, and two are the same page.
+**Cannibalization.** "offboarding software" (best-employee-offboarding-software pos 77.2, homepage 58.5); "employee offboarding software" (same two); "best offboarding software" (same two plus /blog). All rank poorly. Fix: link to best-employee-offboarding-software as canonical. "it offboarding checklist" lands on employee-offboarding-checklist (pos 67.9), not it-offboarding-checklist.
 
-**Cannibalization.**
-- "offboarding software": home (pos 56.6), best-employee-offboarding-software (pos 71.2), choose-offboarding-workflow-software (pos 66.7).
-- "best offboarding software": best-employee-offboarding-software, home, /blog, exit-interview-software.
-- "employee offboarding software": home and best-employee-offboarding-software.
-- "offboarding system": best-employee-offboarding-software and offboarding-remote-employees.
-- "it offboarding checklist" lands on employee-offboarding-checklist instead of it-offboarding-checklist.
-
-**Recommendation.** Rework the title, intro and FAQs of workday-alternatives and lumos-alternatives, which hold roughly 4,670 of the 9,142 impressions at positions 7 to 12 with zero clicks.
+**Recommendation.** Write a supporting post for the mid-market Workday cluster (about 800 impressions across variants at positions 8-10), and have a human apply the Workday and Lumos title changes.
 
 Not stuck on data: the published list has 26 hand-written posts in src/data/posts.ts and no agent posts in content/agent-posts. No earlier metrics report existed.
 
