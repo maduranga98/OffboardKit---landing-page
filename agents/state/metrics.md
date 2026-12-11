@@ -1,5 +1,43 @@
 # Metrics
 
+## 2026-12-11 (GSC 2026-11-12 to 2026-12-09)
+
+**Totals and trend.** 15 clicks, 9,763 impressions. First 14 days (Nov 12-25): 9 clicks, 5,241 impressions. Last 14 (Nov 26-Dec 9): 6 clicks, 4,522 impressions. Impressions down 14%; clicks too few to read.
+
+**Winners (clicks).** knowledge-transfer-template 4 (pos 36.8), employee-hardware-return-process 2 (pos 19.9), employee-offboarding-process 2 (pos 46), then 1 each: homepage, boomerang-employees (pos 6.8), cost-of-bad-employee-offboarding, compliance-records, policy-template, enboarder-alternatives (pos 4.1), google-workspace-offboarding-checklist (33 imp, pos 9.5; first agent post to earn a click). No query row has a click, so best queries cannot be attributed. Impression leaders with zero clicks: workday-alternatives 2,774 (pos 12.8), best-employee-offboarding-software 1,586 (pos 56.9), lumos-alternatives 1,021 (pos 9.3).
+
+**Requested topics.**
+- Manager offboarding checklist: no query in the file. No signal for b06.
+- Offboarding checklist google sheets: no query. Nearest is "it offboarding checklist template" (6 imp, pos 95.7). No signal for b10.
+- Shared accounts / service credentials: no query. Nearest is "how to enforce deprovisioning across saas apps" (11 imp, pos 21, remove-employee-access-saas-applications). No signal for b16.
+- Email templates / communication plan: no query. No signal for b01.
+- Generic checklist demand does exist: "offboarding checklist" 127 imp (pos 74.3), "it offboarding checklist" 162 imp (pos 67.2, lands on employee-offboarding-checklist). That is a ranking problem on existing pages, not a gap for new posts.
+
+**Striking distance.**
+1. "workday alternatives" (workday-alternatives, pos 11.4, 1,365 imp): exact phrase in intro, comparison table.
+2. "workday competitors" (pos 17.4, 241) and "workday alternative" (15.8, 195): add a "Workday competitors" H2, singular in a heading.
+3. "workday competitors for mid-market" (8.4, 128): H2 plus FAQ.
+4. "replacing workday for companies that do not need enterprise hr" (8.5, 43) and "...under 1,000 employees" (9.5, 40): FAQs.
+5. "exit interview software" (exit-interview-software, 28.3, 72): strengthen intro.
+6. "best offboarding software" (/blog, 25.5, 45): link to best-employee-offboarding-software.
+7. "it offboarding" (it-offboarding-checklist, 28.3, 32): overview section; link the Google Workspace and Microsoft 365 posts.
+8. "lumos alternatives" (15.1, 32) and "lumos competitors" (16.9, 32): add to H2s.
+9. "offboarding system" (best-employee-offboarding-software, 25.5, 34): add the term to a heading.
+
+**Weak titles (human applies).**
+- lumos-alternatives ("lumos.com alternatives", 742 imp, pos 6.3). seo_title: "Lumos Alternatives for Offboarding (Compared)". Description: "Compare Lumos alternatives for offboarding and access removal. See what each does well and which fits your team size."
+- workday-alternatives ("workday blog alternatives" 416 imp, pos 9; mid-market 128, pos 8.4). seo_title: "Workday Alternatives for Mid-Market Teams". Description: "Compare Workday alternatives and competitors for mid-market companies that do not need enterprise HR overhead."
+- enboarder-alternatives (74 imp, pos 3.2). Check live snippet first. seo_title: "Enboarder Alternatives: Offboarding-First Options". Description: "Compare Enboarder alternatives that cover offboarding, access removal and exit tasks."
+- Homepage ("offboard", 58 imp): leave.
+
+**Cannibalization.** "offboarding software": best-employee-offboarding-software (77.9), homepage (59.6), choose-offboarding-workflow-software (63.3). "best offboarding software": best-employee-offboarding-software (33.1), homepage (37.2), /blog (25.5), exit-interview-software (81.1). "employee offboarding software": best-employee-offboarding-software and homepage. "it offboarding checklist": employee-offboarding-checklist (67.2) and it-offboarding-checklist (46). Canonical target: best-employee-offboarding-software.
+
+**Stuck.** Workday and Lumos clusters: thousands of impressions at positions 6-12, zero clicks, same in every report since 11-30. Four reports have proposed the same title fixes; I cannot see whether they were applied. Slack and GitHub checklists are drafted, not published, so no data. microsoft-365 checklist: 10 imp, pos 20.8.
+
+**Recommendation.** A human should apply the workday-alternatives and lumos-alternatives title and description changes, then verify the live snippets.
+
+Caveat: 15 clicks cannot support CTR conclusions; windows overlap earlier reports.
+
 ## 2026-12-07 (GSC 2026-11-08 to 2026-12-05)
 
 **Totals and trend.** 13 clicks, 9,695 impressions. First 14 days: 6 clicks, 5,329 impressions. Last 14: 7 clicks, 4,366 impressions. Impressions down 18% after the Nov 12-16 spike; clicks flat and too few to read.

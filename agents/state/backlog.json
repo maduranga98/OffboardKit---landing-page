@@ -41,7 +41,7 @@
       "type": "how-to",
       "priority": 1,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Deactivate vs delete, channel and workflow ownership, app tokens, data export, verified against Slack's help center.",
       "post_file": "content/agent-posts/slack-offboarding-checklist.md"
     },
@@ -52,7 +52,7 @@
       "type": "how-to",
       "priority": 2,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Org removal, personal access tokens, SSH and deploy keys, repo and Actions secrets ownership, verified against GitHub docs.",
       "post_file": "content/agent-posts/github-offboarding-checklist.md"
     },
@@ -163,8 +163,9 @@
       "type": "how-to",
       "priority": 3,
       "review": "none",
-      "status": "queued",
-      "angle": "Rotating shared logins, API keys and service accounts when someone leaves, vendor docs per tool."
+      "status": "drafted",
+      "angle": "Rotating shared logins, API keys and service accounts when someone leaves, vendor docs per tool.",
+      "post_file": "content/agent-posts/shared-accounts-and-service-credentials-offboarding.md"
     },
     {
       "id": "b17",
