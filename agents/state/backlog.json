@@ -7,10 +7,10 @@
       "slug": "employee-offboarding-email-templates",
       "primary_keyword": "employee offboarding email template",
       "type": "template",
-      "priority": 1,
+      "priority": 3,
       "review": "none",
       "status": "queued",
-      "angle": "Ready-to-send emails: resignation acknowledgement, team announcement, client handover, IT notice, last-day thank-you."
+      "angle": "Ready-to-send emails: resignation acknowledgement, team announcement, client handover, IT notice, last-day thank-you. Researcher: as a pure template list it lost three runs (crowded, no sources); reframe as an offboarding communication plan by audience and day."
     },
     {
       "id": "b02",
@@ -144,6 +144,36 @@
       "review": "none",
       "status": "queued",
       "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures."
+    },
+    {
+      "id": "b15",
+      "slug": "offboarding-checklist-for-engineers",
+      "primary_keyword": "offboarding checklist for engineers",
+      "type": "checklist",
+      "priority": 3,
+      "review": "none",
+      "status": "queued",
+      "angle": "Cloud, GitHub, secrets and SSH with AWS/GCP official docs; keep distinct from b05."
+    },
+    {
+      "id": "b16",
+      "slug": "shared-accounts-and-service-credentials-offboarding",
+      "primary_keyword": "shared accounts offboarding",
+      "type": "how-to",
+      "priority": 3,
+      "review": "none",
+      "status": "queued",
+      "angle": "Rotating shared logins, API keys and service accounts when someone leaves, vendor docs per tool."
+    },
+    {
+      "id": "b17",
+      "slug": "offboarding-access-review-audit-evidence",
+      "primary_keyword": "offboarding access review evidence",
+      "type": "guide",
+      "priority": 3,
+      "review": "none",
+      "status": "queued",
+      "angle": "What to record to prove access removal; check overlap with the audit-trails post."
     }
   ]
 }
