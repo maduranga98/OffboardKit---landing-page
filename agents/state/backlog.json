@@ -7,10 +7,10 @@
       "slug": "employee-offboarding-email-templates",
       "primary_keyword": "employee offboarding email template",
       "type": "template",
-      "priority": 1,
+      "priority": 3,
       "review": "none",
       "status": "queued",
-      "angle": "Ready-to-send emails: resignation acknowledgement, team announcement, client handover, IT notice, last-day thank-you."
+      "angle": "Ready-to-send emails: resignation acknowledgement, team announcement, client handover, IT notice, last-day thank-you. Researcher: as a pure template list it lost three runs (crowded, no sources); reframe as an offboarding communication plan by audience and day."
     },
     {
       "id": "b02",
@@ -39,10 +39,11 @@
       "slug": "slack-offboarding-checklist",
       "primary_keyword": "slack offboarding checklist",
       "type": "how-to",
-      "priority": 2,
+      "priority": 1,
       "review": "none",
-      "status": "queued",
-      "angle": "Deactivate vs delete, channel and workflow ownership, app tokens, data export, verified against Slack's help center."
+      "status": "drafted",
+      "angle": "Deactivate vs delete, channel and workflow ownership, app tokens, data export, verified against Slack's help center.",
+      "post_file": "content/agent-posts/slack-offboarding-checklist.md"
     },
     {
       "id": "b05",
@@ -92,8 +93,8 @@
       "type": "guide",
       "priority": 2,
       "review": "none",
-      "status": "queued",
-      "angle": "Time-to-revoke access, checklist completion, asset recovery, knowledge-transfer coverage, with formulas and no invented benchmarks."
+      "status": "parked",
+      "angle": "Time-to-revoke access, checklist completion, asset recovery, knowledge-transfer coverage, with formulas and no invented benchmarks. Parked 2026-12-09: no primary sources; would be opinion."
     },
     {
       "id": "b10",
@@ -147,53 +148,33 @@
     },
     {
       "id": "b15",
-      "slug": "jira-confluence-offboarding-checklist",
-      "primary_keyword": "jira confluence offboarding checklist",
-      "type": "how-to",
-      "priority": 2,
+      "slug": "offboarding-checklist-for-engineers",
+      "primary_keyword": "offboarding checklist for engineers",
+      "type": "checklist",
+      "priority": 3,
       "review": "none",
       "status": "queued",
-      "angle": "Atlassian docs; Jira and Confluence are preset tracker tools."
+      "angle": "Cloud, GitHub, secrets and SSH with AWS/GCP official docs; keep distinct from b05."
     },
     {
       "id": "b16",
-      "slug": "notion-offboarding-checklist",
-      "primary_keyword": "notion offboarding checklist",
+      "slug": "shared-accounts-and-service-credentials-offboarding",
+      "primary_keyword": "shared accounts offboarding",
       "type": "how-to",
-      "priority": 2,
+      "priority": 3,
       "review": "none",
       "status": "queued",
-      "angle": "Workspace ownership transfer rules from Notion help center."
+      "angle": "Rotating shared logins, API keys and service accounts when someone leaves, vendor docs per tool."
     },
     {
       "id": "b17",
-      "slug": "aws-iam-offboarding-checklist",
-      "primary_keyword": "aws iam offboarding checklist",
-      "type": "how-to",
-      "priority": 2,
-      "review": "none",
-      "status": "queued",
-      "angle": "AWS IAM docs; high-risk access for technical admins."
-    },
-    {
-      "id": "b18",
-      "slug": "offboarding-handoff-hr-to-it",
-      "primary_keyword": "hr it offboarding handoff",
+      "slug": "offboarding-access-review-audit-evidence",
+      "primary_keyword": "offboarding access review evidence",
       "type": "guide",
-      "priority": 2,
+      "priority": 3,
       "review": "none",
       "status": "queued",
-      "angle": "Role-by-role split of who asks and who confirms, tied to the tracker."
-    },
-    {
-      "id": "b19",
-      "slug": "workday-alternatives-mid-market",
-      "primary_keyword": "workday competitors for mid-market",
-      "type": "comparison",
-      "priority": 2,
-      "review": "none",
-      "status": "queued",
-      "angle": "Supporting post for workday-alternatives (about 800 impressions at pos 8-10); product-facts only, no competitor claims."
+      "angle": "What to record to prove access removal; check overlap with the audit-trails post."
     }
   ]
 }
