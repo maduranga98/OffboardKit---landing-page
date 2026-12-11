@@ -39,7 +39,7 @@
       "slug": "slack-offboarding-checklist",
       "primary_keyword": "slack offboarding checklist",
       "type": "how-to",
-      "priority": 2,
+      "priority": 1,
       "review": "none",
       "status": "drafted",
       "angle": "Deactivate vs delete, channel and workflow ownership, app tokens, data export, verified against Slack's help center.",
@@ -93,8 +93,8 @@
       "type": "guide",
       "priority": 2,
       "review": "none",
-      "status": "queued",
-      "angle": "Time-to-revoke access, checklist completion, asset recovery, knowledge-transfer coverage, with formulas and no invented benchmarks."
+      "status": "parked",
+      "angle": "Time-to-revoke access, checklist completion, asset recovery, knowledge-transfer coverage, with formulas and no invented benchmarks. Parked 2026-12-09: no primary sources; would be opinion."
     },
     {
       "id": "b10",

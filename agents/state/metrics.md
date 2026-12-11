@@ -60,6 +60,7 @@ All rank poorly, so consolidating internal links to best-employee-offboarding-so
 **Recommendation.** Rewrite the title and description on workday-alternatives and lumos-alternatives, which together hold about 4,600 impressions at positions 7-12 with zero clicks.
 
 Caveat: 9,202 impressions is enough to see where impressions concentrate, but 13 clicks is too few to judge CTR changes. Also the site has no agent posts yet (content/agent-posts is empty), so all analysis is of hand-written posts.
+
 ## 2026-11-30 (evening run), data 2026-11-01 to 2026-11-28
 
 **Totals and trend.** 13 clicks, 9,142 impressions. First 14 days: 5 clicks, 4,800 impressions. Last 14 days: 8 clicks, 4,342 impressions. Impressions fell about 10% after a spike on Nov 12-16 (peak 806 on Nov 14). Clicks are too few to call a trend. Impressions are plentiful, but clicks are tiny, so treat click conclusions as noise.
