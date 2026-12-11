@@ -1,86 +1,107 @@
 # Brief: github-offboarding-checklist (backlog b05)
 
-Date: 2026-12-09. Review level: none (not legal). Type: how-to / checklist.
+Date: 2026-12-05. Review level: none (not legal). Type: how-to / checklist.
 
 ## Keywords
 - Primary: github offboarding checklist
-- Variants: offboard employee github; remove employee from github organization; github offboarding developer leaves; revoke github access when employee leaves; github enterprise managed users offboarding
+- Variants: offboard employee from github; remove employee from github organization; github offboarding developer; revoke github access when employee leaves; github personal access token departing employee
 
 ## Overlap check
-- No existing post in `src/data/posts.ts` or `content/agent-posts/` targets GitHub (grep for slack/github/kpi/metric in posts.ts: zero hits). Nearest: `it-offboarding-checklist`, `remove-employee-access-saas-applications` (tool-agnostic). Distinct vendor-specific intent.
-- GSC (2026-11-10 to 12-07): no candidate-specific data checked; pick rests on judgment.
+- `src/data/posts.ts` has no GitHub, Slack or metrics post. Nearest: `it-offboarding-checklist`, `remove-employee-access-saas-applications` (tool-agnostic), `employee-hardware-return-process`. `content/agent-posts/` holds only the Google Workspace and Microsoft 365 drafts. No overlap in intent; link, do not repeat.
+- GSC (2026-11-06 to 12-03): zero queries mentioning GitHub, Slack, metrics or KPIs. Closest signals: "it offboarding", "it offboarding checklist", "how do i offboard an employee and revoke access to all cloud apps at once" (all tiny impressions, our pages ranking 15-70). No data favors any of the three candidates, so the pick rests on judgment (below).
 
-## Why this one wins over b04 Slack and b09 metrics (judgment, no volume data)
-- b05 GitHub: buyer is IT/engineering lead at a 50-500 person firm. High-risk system (source code, secrets), so reader has real urgency. GitHub docs are open, specific and verified (below). Search results show GitHub's own pages plus a few engineering-team lists, so the SERP lacks a clear role/credential-by-credential checklist. Effort: moderate, all facts citable.
-- b04 Slack: the only official page I opened (deactivate your own account) covers self-deactivation, not admin steps. Admin deactivation, ownership transfer, app tokens, and export (Slack help center) are not verified yet. Needs another source pass; do next. SERP is thin on official admin detail, so it is a good follow-up.
-- b09 metrics: results are almost all vendor blogs (4spot, Hogonext, Hono, Applaud). No primary source exists for offboarding metrics; formulas would be our own opinion. Lowest buyer intent (informational), weakest sourcing, risk of invented benchmarks. Park.
-- b01 email templates stays fallback: crowded, low buyer intent.
+## Candidate comparison (judgment, no volume data)
+- b05 GitHub (PICK): reader is the IT admin / engineering manager who owns access removal, the same buyer as the M365 and Google posts. Official docs exist and contain several non-obvious facts that top results blur (deploy keys survive removal, owners cannot revoke classic PATs from the org UI, SSH keys from a revoked fine-grained token keep working, Actions secrets must be rotated by hand). Highest information gain, moderate effort, no legal risk. Product fit is natural (the tracker covers GitHub, a setup preset).
+- b04 Slack: verified Slack pages are thin (deactivate page does not cover workflows, channel ownership, billing, SSO/SCIM; no export or delete-vs-deactivate detail confirmed this run). Good, but Slack's own page gives little beyond "deactivate; messages stay; tokens revoked", so information gain is lower and more claims would be unsupportable. Do next only after a further source pass (see below).
+- b09 metrics: weakest buyer intent (research-stage), no primary sources possible (formulas are our own), and "no invented benchmarks" removes what top pages lead with. Information gain exists (formula definitions) but it is the most likely to read as generic. Do after b05/b04. Product fit is analytics (Growth+) only; do not describe which metrics the product reports beyond what product-facts says.
 
 ## Intent and what ranks
-- Dominant intent: step list for admins who must remove a leaver safely. Winning format: ordered checklist plus decision table.
-- Official GitHub docs cover individual pieces (remove member, enterprise offboarding) but are split across pages and do not give one sequence. Competitor/other pages (from search snippets only, not opened): one engineering-team list suggests rotating shared tokens and checking direct repo collaborator access. I did not read third-party pages in full; do not cite them.
+- Dominant intent: practical checklist for a developer-access removal, with an order of operations. Winning format: numbered steps plus a "what survives removal" table.
+- Results seen via search snippets only (not read in full; do not cite): Manifestly checklist templates, madewithlove, safeguard.sh, passwork.pro, a DEV Community script post, plus GitHub's own docs. Generic checklists say "remove from org, rotate keys" without saying which credentials survive removal. Many push scripts or paid tools.
+- Competitor and third-party wording must not be copied. The post needs only GitHub docs.
 
 ## Information-gain angle
-1. A "what the leaver still holds after you remove them" table: things that stop (their PATs, SSH keys, app authorizations for org resources) versus things that do not (deploy keys, machine-user accounts, shared secrets, local clones, forks in other orgs, personal account itself).
-2. Branching by account type: standard org members, org with SCIM/SSO, Enterprise Managed Users (suspend via IdP; cannot be fully removed).
-3. Trap list: removing from team vs org, internal-repo access via other enterprise orgs, unaffiliated members, volume-license seats not auto-reduced, three-month restore window.
-4. Owner column and day-0 / day-1 / day-30 sequence, and a "who else knew this secret" rotation prompt framed as a recommendation, not GitHub guidance.
+1. "What dies on removal vs what survives" table: PATs, SSH keys and app authorizations lose org access on removal; deploy keys do not; Actions/org secrets the person knew do not rotate themselves; forks and local clones persist; their personal account stays theirs.
+2. Personal accounts vs Enterprise Managed Users (EMU) vs SCIM/SSO branch: three different removal paths, with the doc caveats.
+3. Owner-side token review: fine-grained tokens can be reviewed and revoked by owners; classic tokens cannot be revoked there; SSH keys created by a revoked token keep working.
+4. Sequence by day with owners (HR notifies, engineering manager lists repos and secrets, org owner removes, security rotates), and a "before removal" step to hand over repo ownership and move automation off personal tokens.
+5. A closing "prove it" step tied to a tracking record (see product fit).
 
-## Outline (H2s)
-Start with a 30-80 word direct answer: remove from the org (or suspend via the IdP for EMU), then handle what is not tied to the person (deploy keys, machine users, secrets), then confirm and record it.
-1. Before you start: account type (personal org member, SCIM, EMU) and who is an owner
-2. Step 1: Remove or suspend the account (manual removal path; IdP route for SCIM/EMU)
-3. What stops working and what does not (table)
-4. Step 2: Check team, collaborator and enterprise access (internal repos, other orgs, unaffiliated members)
-5. Step 3: Deploy keys, machine users and shared secrets (rotate; our recommendation, flagged as such)
-6. Step 4: Forks, local copies and ex-employee reminders (GitHub says you are responsible for ensuring deletion)
-7. Step 5: Licenses and billing (volume license does not auto-reduce)
-8. The restore window (three months) and reinstating
-9. Day-by-day sequence and owners (table)
-10. How to prove it was done (tracking record; product fit)
-11. FAQs (last)
+## Proposed outline (H2s)
+Start with a 30-80 word direct answer: remove the person from the org (or deprovision via your IdP), review tokens, delete or rotate deploy keys and secrets they knew, hand over repos and automation, then confirm and record it.
+1. Before you remove anyone: inventory what the person owns (repos, automation using their tokens, org owner role, deploy keys they added)
+2. Step 1: Remove from the organization (UI path, SCIM/EMU path, outside collaborators)
+3. What removal does and does not revoke (table)
+4. Step 2: Review and revoke tokens (fine-grained in org settings; classic tokens limits; SAML authorized credentials)
+5. Step 3: Deploy keys, machine users and Actions secrets (find, replace, rotate)
+6. Step 4: Forks, local clones and commit history (what stays)
+7. Step 5: Licenses and billing (volume licensing does not auto-reduce)
+8. Day-by-day sequence and owners (table)
+9. How to prove it was done (tracking record; product fit)
+10. FAQs (last)
 
-## FAQs (candidate)
-- Does removing someone from the org delete their GitHub account? (No: on personal accounts the person keeps their account; EMU accounts are suspended, not removed.)
-- Do their personal access tokens and SSH keys still work?
-- Do deploy keys stop when the person leaves?
+## FAQ candidates
+- Does removing someone from the org revoke their personal access tokens and SSH keys?
+- Do deploy keys stop working when the person who added them leaves?
+- Can an org owner revoke a departing employee's classic personal access token?
+- Can I restore a removed member? (three months of membership data)
 - What happens to their commits and pull requests?
-- Can I restore a removed member?
-- Does removing a member reduce my bill?
+- Does removal stop billing?
+- What changes with Enterprise Managed Users?
 
-## Sources (all opened 2026-12-09)
+## Sources (all opened 2026-12-05; re-verify wording at write time)
 1. https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization
-   - Removal path: People tab, Remove from organization. Membership data kept three months; re-invite restores data and private forks they owned. Loses access to private forks of org private repos but may keep local copies; org responsible for ensuring deletion. Forks in other orgs are controlled by those orgs. Pending invitations they sent are canceled. SCIM: remove from the GitHub app in IdP and IdP groups. Internal repos stay accessible if the user remains in another enterprise org. Volume license billing: removal does not auto-reduce license count.
-   - Page does NOT say: who may remove, last-owner rule, tokens, SSH keys. Do not claim those from this page.
+   - Removed members lose access to org repositories and private forks of private repos, but may keep local copies they can no longer sync; owners are responsible for ensuring confidential material is deleted.
+   - Membership data kept three months; re-inviting within that window can restore data and private forks.
+   - Volume license billing does not auto-lower paid count after removal.
+   - SCIM or EMU: remove the user from the GitHub app in the IdP instead of manually. Manual path: org People tab, select members, Remove from organization, confirm.
+   - Internal repo exception on GitHub Enterprise Cloud for users still in another enterprise org. Unaccepted invites sent by the member are canceled.
 2. https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding
-   - Personal accounts: remove from enterprise; outside collaborators removed per repository. EMU: suspend via IdP; "not possible to remove a managed user account from the enterprise completely". PATs, SSH keys, app authorizations stop working for enterprise/org resources. License use stops, billing may lag to next cycle. Personal-account users can still sign in and use other GitHub resources. Commits, issues, PRs remain; EMU username obfuscated. Removing from all orgs is often not sufficient to fully offboard (unaffiliated member and owner/billing-manager caveats). Page does not mention secrets or manual token revocation. Scope is GitHub Enterprise Cloud; label it so.
-3. https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys
-   - Deploy key is attached to the repository, not a person; stays active if the creator is removed; no expiry. Machine user: non-human account used for automation. Page does not say what happens to a machine user when its setter leaves.
-4. https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions
-   - Who can manage secrets (write access for repo secrets; admin for environment secrets; org owners for org secrets; org secret access policy limits repos). Page says NOTHING about rotation or departing users, so "rotate secrets the leaver could read" must be worded as OffboardSet's practical advice, not GitHub's.
-5. Optional, not yet opened: https://docs.github.com/en/organizations/managing-membership-in-your-organization/reinstating-a-former-member-of-your-organization and https://docs.github.com/en/organizations/organizing-members-into-teams/removing-organization-members-from-a-team (linked from source 1). Writer should open before citing.
+   - PATs, SSH keys and app authorizations "can no longer be used to access your enterprise's and organizations' resources"; access returns if the user is re-added.
+   - License consumption stops (billing may lag to next cycle). Personal accounts: the user can still sign in to GitHub and use non-enterprise resources. EMU: user cannot sign in to managed account and cannot be completely removed from the enterprise.
+   - Commits, issues, PRs and comments remain in organization-owned repos; EMU usernames are obfuscated.
+   - Page does NOT cover forks, deploy keys, Actions secrets or give a manual checklist, so those claims need sources 3-6.
+3. https://docs.github.com/en/organizations/managing-programmatic-access-to-your-organization/reviewing-and-revoking-personal-access-tokens-in-your-organization
+   - Owners review and revoke fine-grained PATs: org Settings, Personal access tokens, Active tokens. Cannot review or revoke classic tokens in this UI; classic tokens can access org resources until they expire unless the org restricts them. SSH keys created by a revoked token keep working. Creator is emailed.
+4. https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys
+   - Deploy keys are tied to the repository, not to organization membership; if the creator is removed the key stays active; no expiry. Machine-user keys typically lack a passphrase.
+5. https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions
+   - Who can create secrets (repo write, environment admin, org owners); `gh secret list` with `--env` and `--org`; admin:org scope needed for org secrets; OIDC reduces long-lived stored credentials. Page says nothing about rotating on departure, so phrase rotation as OffboardSet's recommended practice, not GitHub doctrine.
+6. https://docs.github.com/en/organizations/granting-access-to-your-organization-with-saml-single-sign-on/viewing-and-managing-a-members-saml-access-to-your-organization
+   - Per member: People, member, "SAML identity linked": revoke linked identity, active sessions, authorized credentials. Revoking a credential removes only the SAML authorization; token/key not deleted. With SCIM, identity revoke removes metadata so IdP can no longer deprovision that user. Actions logged in the audit log.
+7. https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-outside-collaborators/removing-an-outside-collaborator-from-an-organization-repository
+   - Owners and repo admins remove outside collaborators; forks of private repos are deleted; local clones remain. Outside collaborators cannot be removed in enterprise settings (source 2).
+8. (Optional, user-side) https://docs.github.com/en/account-and-profile/how-tos/account-settings/prepare-for-job-change
+   - Personal account stays with the employee; guidance for the departing person: remove company email, move 2FA off company devices, transfer owned repos, leave org, delete work forks and local copies. Does not mention SSH keys or PATs.
 
 ## Internal links (slugs verified in `src/data/posts.ts`)
 - `/blog/it-offboarding-checklist`
 - `/blog/remove-employee-access-saas-applications`
 - `/blog/employee-offboarding-checklist`
-- `/blog/employee-offboarding-compliance-records-audit-trails`
-- Also `/blog/google-workspace-offboarding-checklist` and `/blog/microsoft-365-offboarding-checklist` if those drafts are merged by then (check posts.ts and generated file first).
+- `/blog/employee-hardware-return-process` (local clones, laptops)
+- `/blog/employee-offboarding-compliance-records-audit-trails` (proof step)
+- Sibling drafts `/blog/google-workspace-offboarding-checklist` and `/blog/microsoft-365-offboarding-checklist` only if they are published by merge time (check `agents:check` link validation).
 
 ## Product fit (only from `agents/product-facts.md`)
-- One or two mentions, never in the opening. Fit: the "prove it was done" section. GitHub is a preset in the tool list; each tool gets pending / revoked / not applicable with who, when, note, plus overdue alerts and audit trail (Starter+). Say "track and confirm". Also role-based checklist templates with owners and deadlines counted back from last working day.
-- Make clear GitHub steps are done by an org owner in GitHub. Link `/pricing` or signup at most once.
+- Natural spot: "How to prove it was done". OffboardSet is a tracker: a company lists its own tools (GitHub is a setup preset); each tool gets pending / revoked / not applicable with who, when and a note, plus overdue alerts and an audit trail (Starter+). Say "track and confirm". Also role-based checklist templates with owners and deadlines counted back from the last working day (Basic 1 template, Starter 5).
+- One or two mentions, never in the opening. At most one link to `/pricing` or https://app.offboardset.com/signup. Make clear GitHub removal is done by an org owner in GitHub.
 
 ## Do not claim
-- That OffboardSet connects to GitHub, removes users, or revokes tokens. No "10 integrations", no deprovisioning.
-- Any compliance badge, customers, results, competitor prices, or any statistic (e.g. cost of leaked secrets) without a linked source.
-- Anything about GitHub tokens/SSH keys stopping for non-enterprise orgs: source 2 is Enterprise Cloud docs. Keep wording "on GitHub Enterprise Cloud, per GitHub".
-- Who can remove members, last-owner behavior, PAT revocation procedure, or fine-grained token behavior: unverified.
-- Menu labels beyond those quoted; say "as of December 2026".
+- OffboardSet connects to GitHub, removes members, revokes tokens or deprovisions. No "10 integrations".
+- SOC 2/GDPR/HIPAA, uptime, customers, results, competitor prices.
+- Any statistic (leaked-secret rates, breach cost) without a linked source; none from competitor blogs.
+- That removal deletes SSH keys or tokens. Docs say they can no longer access org resources, and fine-grained token revocation leaves created SSH keys working; use the doc wording.
+- GitHub doctrine on secret rotation or "best practice" for deploy keys (docs are silent); label as the post's recommendation.
+- Exact UI labels beyond those quoted above; add "as of December 2026". Enterprise Cloud vs Team/Free differ (source 2 is the enterprise page); say which plan a step applies to and do not assume SCIM/SAML exist.
+- Copilot seat details beyond "license consumption stops" per source 2.
 
 ## Risks
-- Legal: low. Avoid retention-law claims; no legal-hold advice.
-- Facts rot: GitHub UI and docs change; add "as of" date.
-- Plan differences: Free/Team vs Enterprise Cloud behavior differs; label every claim with its scope.
+- Legal: low. No retention-law statements; if the topic of removing access during a dispute comes up, defer to counsel.
+- Facts rot: GitHub renames settings often. Include "as of" date and source links.
+- Plan variance (Free/Team vs Enterprise Cloud vs EMU) is the main accuracy risk; fact-checker should verify each branch.
 - Competitor facts: none needed.
-- Writer must run `npm run agents:check`; weekly cap.
+- Run `npm run agents:check`; keep within weekly cap.
+
+## Notes for the next briefs
+- b04 Slack: still need a source pass on https://slack.com/help/articles/204475027 (deactivate), https://slack.com/help/articles/360000446446 (apps/tokens), Slack's data export, and Slack's delete/ownership/channel docs, plus Slack workflow ownership. Verified so far: only owners/admins deactivate; role hierarchy; primary owner cannot be deactivated until ownership is transferred; no notification; messages/files remain; removed from all channels and signed out; profile data kept; apps may deactivate, API tokens revoked, bot users/slash commands/incoming webhooks can stay active; internal apps with all collaborators deactivated may deactivate; enterprise org deactivation only at org level.
+- b09 metrics: build from definitions and formulas the reader can compute; cite only official sources for any stats (e.g. none needed).

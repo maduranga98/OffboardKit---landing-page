@@ -1,172 +1,156 @@
 ---
 slug: github-offboarding-checklist
-title: "GitHub Offboarding Checklist: Remove a Leaver Safely, Step by Step"
-seo_title: "GitHub Offboarding Checklist for Admins"
-description: "A GitHub offboarding checklist for owners: remove or suspend the account, then handle deploy keys, secrets, forks and licenses the leaver still touches."
-excerpt: "Removing someone from your GitHub org is only step one. A checklist covering account types, what stops, what does not, and who owns each step."
-tag: Security
-icon: key
-date: "Dec 9, 2026"
+title: "GitHub Offboarding Checklist: Remove Access and What Still Survives"
+seo_title: "GitHub Offboarding Checklist for Developers"
+description: "A GitHub offboarding checklist for org owners and IT: remove the member, review tokens, replace deploy keys, rotate secrets, and record it."
+excerpt: "Removing someone from your GitHub organization is only step one. Deploy keys, classic tokens and Actions secrets need separate handling. Here is the order."
+tag: Checklist
+icon: clipboard
+date: "Dec 5, 2026"
 primary_keyword: github offboarding checklist
 review: none
 qa_verdict: pass
-qa_notes: Re-fetched all four GitHub sources and confirmed claims; replaced unsourced team-vs-org claim with sourced IdP-group guidance, reworded machine-user passage as our recommendation, removed unsourced contractor generalization.
+qa_notes: All claims checked against the seven fetched GitHub docs and product-facts.md; scoped the token/SSH row to GitHub's enterprise documentation; no other claim changes needed. Own recommendations (secret rotation, key replacement) are labeled as such.
 sources:
   - https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization
   - https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding
+  - https://docs.github.com/en/organizations/managing-programmatic-access-to-your-organization/reviewing-and-revoking-personal-access-tokens-in-your-organization
   - https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys
   - https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions
+  - https://docs.github.com/en/organizations/granting-access-to-your-organization-with-saml-single-sign-on/viewing-and-managing-a-members-saml-access-to-your-organization
+  - https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-outside-collaborators/removing-an-outside-collaborator-from-an-organization-repository
 ---
 
-To offboard someone from GitHub, remove them from your organization (or suspend them through your identity provider if you use Enterprise Managed Users). Then handle what is not tied to the person: deploy keys, machine-user accounts and shared secrets. Finally, confirm the result, check licenses and record who did what and when. Removal alone does not finish the job.
+To offboard a developer from GitHub, hand over their repositories and automation first, then remove them from the organization (or deprovision them in your identity provider), review and revoke their tokens, and replace any deploy keys and Actions secrets they knew. Finally, confirm the result and record it. Removal alone does not clean up everything.
 
-This guide is for the org owner or IT lead who has to close out a developer's access. It reflects GitHub's documentation as of December 2026. GitHub changes its interface and plans often, so each claim names its scope and links to the page that supports it.
+This checklist is for the org owner, IT admin or engineering manager who owns access removal. It reflects GitHub's documentation as of December 2026. GitHub renames settings often, so each step links to the page that describes it. Plans differ (Free and Team, Enterprise Cloud, Enterprise Managed Users), and the steps below say which one applies.
 
-## Before you start: know which kind of account setup you have
+## Before you remove anyone: take inventory
 
-The right steps depend on how people join your GitHub organization. Check this first, because it decides whether you act in GitHub or in your identity provider (IdP).
+Do this before the last day, while the person can still answer questions. Removal is quick. Finding out afterward that a production deploy ran on their personal token is not.
 
-| Setup | How you offboard | What happens to the account |
-| --- | --- | --- |
-| Personal accounts, manual membership | Remove the person from the organization in GitHub | The person keeps their own GitHub account |
-| Personal accounts with SCIM or an IdP | Remove them from the GitHub app and linked groups in the IdP | The person keeps their own GitHub account |
-| Enterprise Managed Users (EMU), GitHub Enterprise Cloud | Suspend by removing them from the GitHub app in the IdP | The account is suspended, not deleted |
+Ask the person and their manager to list:
 
-Per [GitHub's removal guide](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization), if membership is managed through SCIM or an IdP, you remove the user from the GitHub app in the IdP and from any linked IdP groups instead of using the People page. For EMU, check the member type first. If it says "Managed by IdP groups", remove the user from those linked groups.
+- **Repositories they own or are the only admin of.** Give a second admin or a team access first.
+- **Automation that uses their credentials.** Scripts, CI jobs, bots and integrations that authenticate with a personal access token or a personal SSH key.
+- **Deploy keys they added** to repositories, and any machine users they set up.
+- **Secrets they created or saw.** Per [GitHub's secrets documentation](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions), people with write access to an organization repository can create repository secrets, environment secrets need admin access, and organization owners can create organization secrets. Anyone who could create a secret may have handled the value.
+- **Owner or admin roles** at the organization level.
+- **Outside access** such as guest accounts, contractor accounts or third-party apps they approved.
 
-Also decide who does what. GitHub steps are done by an organization owner inside GitHub. Revoking access in other tools is a different task for a different owner, which is why a single tracked checklist helps (more on that near the end).
+If you do one thing from this section, move automation off personal tokens. A workflow that depends on a departing person's credentials will break on their last day, or worse, keep working when it should not.
 
-## Step 1: Remove or suspend the account
+## Step 1: Remove the person from the organization
 
-For a manually managed organization, [GitHub documents these steps](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization):
+The path depends on how membership is managed.
 
-1. Open your profile picture menu and choose Organizations.
-2. Open the organization, then People.
-3. Select the member or members to remove.
-4. Use the dropdown on the selected members and choose Remove from organization.
-5. Review the list and confirm with Remove members.
+**Manual membership (no SCIM).** Per [GitHub's removal guide](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization), open the organization's People page, select the member, use the selection dropdown, choose Remove from organization, then review the list and confirm.
 
-For an Enterprise Managed Users setup on GitHub Enterprise Cloud, you suspend the account through the IdP. The user then shows as suspended on the enterprise People page. GitHub is explicit that ["it is not possible to remove a managed user account from the enterprise completely"](https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding), so do not wait for the account to disappear.
+**SCIM or Enterprise Managed Users.** Do not remove people by hand. The same guide says that if SCIM manages membership, you remove the user from the GitHub app in your identity provider and from any linked IdP groups. For Enterprise Managed Users, if the member type is "Managed by IdP groups," remove the user from the IdP groups linked to teams with access to the organization.
 
-Two side effects to know about from the same removal guide: pending invitations the removed member sent are canceled, and the person loses access to private forks of your organization's private repositories.
+**Outside collaborators.** These are not members. According to [GitHub's outside collaborator page](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-outside-collaborators/removing-an-outside-collaborator-from-an-organization-repository), owners and repository admins remove an outside collaborator's access to a repository. Forks of private repositories are deleted when a collaborator is removed, but the person keeps any local clones.
 
-Do this on the person's last day, at the time access should end, not at the end of the week. If your offboarding checklist counts tasks back from the last working day, put this near the top.
+Two details from the removal guide are worth knowing:
 
-## What stops working and what does not
+- The member's membership data is saved for three months. If you re-invite them in that window, you can restore their data and any private forks they owned.
+- On Enterprise Cloud, if the person still belongs to at least one other organization in the enterprise, they keep access to repositories with internal visibility in the organization they were removed from.
 
-This is where most offboarding gaps live. The table separates what GitHub documents as ending from what is not tied to the person and keeps working.
+## What removal does and does not revoke
 
-| Item | Stops when you remove or suspend? | Source or note |
-| --- | --- | --- |
-| Access to private and internal resources of the enterprise and its orgs | Yes, on GitHub Enterprise Cloud | [GitHub offboarding concepts](https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding) |
-| Personal access tokens, SSH keys and app authorizations, for enterprise and org resources | Yes, on GitHub Enterprise Cloud, per GitHub | Same page. Re-adding the user restores them |
-| Pending invitations they sent | Yes, they are canceled | [Removal guide](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization) |
-| The person's own GitHub account (personal accounts) | No. They can still sign in and use GitHub generally | GitHub offboarding concepts |
-| Commits, issues, pull requests, comments | No. They remain in org-owned repositories | GitHub offboarding concepts |
-| Deploy keys | No. A deploy key belongs to the repository, not a person | [Deploy keys docs](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys) |
-| Local clones on their laptop | No. They cannot sync them, but may keep the copies | Removal guide |
-| Forks in other organizations | No. Those organizations control them | Removal guide |
-| Secrets they knew | No. Nothing about removal changes a secret value | Our reasoning, see Step 3 |
+This is the part most checklists blur. The table separates what GitHub documents as ending from what you still have to handle.
 
-The token and key behavior comes from the Enterprise Cloud documentation. We did not find equivalent wording for other plans, so if you are on Free or Team, verify token and key behavior yourself rather than assuming it matches.
+| Item | After removal from the org | Your action | Source |
+| --- | --- | --- | --- |
+| Personal access tokens, SSH keys, app authorizations | Per GitHub's enterprise documentation, can no longer be used to access the enterprise's and organizations' resources. Access returns if the user is re-added. | Review tokens (Step 2) | [GitHub user offboarding](https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding) |
+| Classic personal access tokens | Unless the organization restricts them, can access organization resources until they expire | Restrict classic tokens at the org level; owners cannot revoke them in the token review screen | [Token review page](https://docs.github.com/en/organizations/managing-programmatic-access-to-your-organization/reviewing-and-revoking-personal-access-tokens-in-your-organization) |
+| Deploy keys | Stay active, because they are tied to the repository and not to a user. No expiry date. | Find and replace them (Step 3) | [Deploy keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys) |
+| Actions secrets | Not covered by GitHub's removal pages. Values the person could see remain valid. | Rotate as a precaution (Step 3) | Our recommendation |
+| Private forks of org private repos | Access lost | Confirm deletion of local copies | [Removal guide](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization) |
+| Local clones | May still exist, but cannot sync with your organization's repositories | Ask for deletion; you are responsible for making sure confidential material is deleted | [Removal guide](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization) |
+| Commits, issues, pull requests, comments | Retained in organization-owned repositories | None | [GitHub user offboarding](https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding) |
+| Their personal GitHub account | With personal accounts, the person can still sign in and use other resources on GitHub | None. It is theirs. | [GitHub user offboarding](https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding) |
+| Enterprise Managed Users account | The user can no longer sign in. The account is suspended, not removed, and the username is obfuscated. | None | [GitHub user offboarding](https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding) |
 
-## Step 2: Check team, collaborator and enterprise access
+The Actions secrets row is our own advice. GitHub's secrets page does not discuss rotation on departure, so treat it as a recommended practice, not a GitHub rule.
 
-Removing the person from the organization is not always the same as removing every path to your code. Work through these.
+## Step 2: Review and revoke tokens
 
-- **Teams and IdP groups.** If a member's type shows "Managed by IdP groups", GitHub says to remove the user from the linked IdP groups, as the [removal guide](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization) describes. After removal, check the People page and your team lists to confirm the person is gone.
-- **Outside collaborators.** On personal-account enterprises, GitHub says outside collaborators are the exception: they must be [removed from each repository separately](https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding). Check your contractor list against each repository.
-- **Internal repositories in other orgs.** If the person still belongs to another organization in your enterprise, they keep access to internal-visibility repositories in the organization they left, per the [removal guide](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization).
-- **Unaffiliated members.** GitHub notes that removing someone from every organization is often not enough. A personal-account user is removed from the enterprise only if the enterprise uses personal accounts, the unaffiliated users policy is disabled, and the user holds no enterprise owner or billing manager role. Otherwise they remain, as an owner or billing manager, or as an unaffiliated user.
-- **Enterprise roles.** Unaffiliated users lose access to internal repositories but keep enterprise roles and directly granted Copilot licenses. Check the enterprise People page, not just the org.
+Two kinds of tokens matter, and owners have different powers over each.
 
-If the leaver was an owner or billing manager, treat that as its own task: reassign the role before or alongside removal.
+**Fine-grained personal access tokens.** Per [GitHub's token review page](https://docs.github.com/en/organizations/managing-programmatic-access-to-your-organization/reviewing-and-revoking-personal-access-tokens-in-your-organization), go to the organization's Settings, open Personal access tokens, then Active tokens. Any fine-grained token that can access your organization is listed. Open a token and click Revoke, or select several and revoke them together. The person who created the token gets an email notification.
 
-## Step 3: Deploy keys, machine users and shared secrets
+Two catches from that page:
 
-This step is where "we removed them" and "they have no access" part ways.
+- A revoked fine-grained token still gets read access to public organization resources.
+- SSH keys created by a revoked fine-grained token continue to work. Check for keys created through tokens as a separate item.
 
-**Deploy keys.** A deploy key is attached to a repository, and [GitHub documents](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys) that it stays active if the person who created it leaves. Review each repository's deploy keys and delete any the leaver added that you do not need. Replace the ones you do need with a key you generate and store properly.
+**Classic personal access tokens.** Organization owners can only view and revoke fine-grained tokens in that screen. Unless your organization restricts classic tokens, a classic token can access organization resources until it expires. The practical consequence is that you should restrict classic tokens in your organization policy before the next person leaves, not after.
 
-**Machine users.** GitHub's deploy keys page describes a machine user as an account created for automation that no human uses directly. That page does not say what happens to a machine user when its creator leaves. As our recommendation, not GitHub guidance: if the leaver set one up, confirm who holds its credentials and recovery email, and move them to a team-owned mailbox.
+**SAML single sign-on.** If your organization uses SAML, [GitHub's SAML access page](https://docs.github.com/en/organizations/granting-access-to-your-organization-with-saml-single-sign-on/viewing-and-managing-a-members-saml-access-to-your-organization) lets owners revoke a member's linked identity, active sessions and authorized credentials. Revoking a credential removes only its SAML authorization. The token or SSH key still exists. With SCIM, revoking the linked identity on GitHub also removes the SAML and SCIM metadata, so your identity provider can no longer deprovision that identity. In that case, do the revocation in the identity provider. GitHub records these actions in the audit log.
 
-**Secrets.** GitHub's documentation on [using secrets in GitHub Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions) describes who can manage them: write access for repository secrets, admin access for environment secrets, and organization owners for organization secrets, with an access policy that limits which repositories can use an org secret. That page does not cover rotation or departing users, so what follows is our recommendation, not GitHub guidance.
+## Step 3: Deploy keys, machine users and Actions secrets
 
-Ask one question per secret: could the leaver have read this value? If the answer is yes or maybe, rotate it. Start with these:
+This is where leavers' access most often lingers, because none of it is tied to a person's membership.
 
-1. Cloud and deployment credentials stored as organization secrets.
-2. Repository and environment secrets in repos the person could administer.
-3. Credentials the person pasted into shared docs, chats or local `.env` files.
-4. Webhook signing secrets and third-party API keys used in CI.
+1. **List deploy keys on each repository the person administered.** [GitHub states](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys) that a deploy key stays active when its creator is removed, because it belongs to the repository. Deploy keys have no expiry date. Delete keys nobody can account for, and replace the rest with a new key stored by the team, not an individual.
+2. **Check machine users.** GitHub notes that deploy keys and machine user keys are usually not protected by a passphrase. If the departing person set up a machine user, change its credentials and add the key to a shared password manager.
+3. **List the secrets.** The GitHub CLI can list them. Use `gh secret list --env ENV_NAME` for environment secrets and `gh secret list --org ORG_NAME` for organization secrets. Organization secrets also require the `admin:org` scope, as [GitHub's secrets page](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions) explains.
+4. **Rotate what the person could see.** Our recommendation is to rotate any secret the person created or had permission to read, starting with cloud credentials and deploy tokens.
+5. **Reduce stored credentials.** For workflows that deploy to a cloud provider supporting OpenID Connect, GitHub says you can authenticate directly and stop storing those credentials as long-lived secrets.
 
-Record the rotation date next to the person's name. It is the item most often skipped, because nothing in the GitHub removal flow prompts for it.
+## Step 4: Forks, local clones and commit history
 
-## Step 4: Forks, local copies and ex-employee reminders
+Removal ends access to your repositories. It does not erase what a person already has on a laptop.
 
-You cannot reach into someone's laptop. GitHub says a removed member [may keep local copies but cannot sync them with your repositories, and that you are responsible for making sure former members delete confidential information and intellectual property](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization).
-
-Practical ways to meet that responsibility, as our suggestion:
-
-- Send a short written reminder on the last day that company code and data must be deleted from personal devices and accounts.
-- Include forks the person created in their own personal account or in other organizations, since forks in other organizations are controlled by those organizations.
-- Return and wipe company laptops through your normal hardware process. See our [employee hardware return guide](/blog/employee-hardware-return-process).
-- Ask for a short written confirmation, and file it with the offboarding record.
+- **Local copies:** The removal guide says former members may still have local copies but cannot sync them, and that you are responsible for making sure confidential information is deleted. Put a written request in the exit paperwork and have the person confirm it. For company laptops, see the [hardware return process](/blog/employee-hardware-return-process).
+- **Forks:** Private forks of your private repositories lose access on removal. The removal guide also notes that a removed member may keep access through forks owned by other organizations, so ask about those during the exit conversation.
+- **History:** Commits, issues, pull requests and comments stay in organization-owned repositories. Do not rewrite history to hide a person. It is not needed, and it breaks everyone else's clones.
 
 ## Step 5: Licenses and billing
 
-Removing a member does not always change your bill. For volume-license billing, [GitHub says removal does not automatically reduce the paid license count](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization). To pay for fewer licenses, follow GitHub's plan downgrade steps.
+Removal does not always lower the bill immediately. Per the removal guide, with volume license billing the paid license count does not automatically downgrade, so you must follow the downgrade steps separately. On Enterprise Cloud, the departing user stops consuming licenses, but it may not appear on your bill until the next billing cycle, according to the [user offboarding page](https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding). Put a billing check on the calendar so the seat does not quietly renew.
 
-On Enterprise Cloud, the removed user stops consuming enterprise licenses, including GitHub Enterprise and Copilot, but [the change may not show up on the bill until the next billing cycle](https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding). Add a calendar reminder to compare the invoice with your seat list after the next cycle.
+## Day-by-day sequence and owners
 
-## Restoring access and the three-month window
+Split the work so no single person has to remember everything. Adjust the days to your notice period.
 
-GitHub keeps a removed member's membership data for three months. If you reinvite them within that window, [you can restore their data and any private forks they owned](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization).
-
-This cuts both ways. It helps if you removed the wrong person or a contractor returns. It also means you should not treat removal as the point where every trace is gone. For EMU on Enterprise Cloud, GitHub says re-adding the user restores their tokens, keys and app authorizations, so a reinstated person needs a deliberate access review, not a quiet re-add.
-
-## A day-by-day sequence with owners
-
-Use this as a starting template. Adjust days to your own policy.
-
-| When | Task | Owner |
+| When | Owner | Task |
 | --- | --- | --- |
-| Before last day | Identify account type, owner or billing manager roles, and outside-collaborator access | Org owner |
-| Before last day | List repos, deploy keys and machine users the person created | Engineering lead |
-| Last day | Remove from org, or suspend via IdP | Org owner |
-| Last day | Check teams, outside-collaborator access and other enterprise orgs | Org owner |
-| Last day | Send the delete-local-copies reminder | HR or manager |
-| Day 1 | Rotate secrets the person could read, replace their deploy keys | Engineering lead |
-| Day 1 | Reassign any machine-user credentials and recovery email | Engineering lead |
-| Next billing cycle | Compare seats and invoice, reduce licenses if needed | Finance or org owner |
+| Notice given | HR | Tell the engineering manager and IT the last working day |
+| Within 2 days | Engineering manager | List owned repositories, automation on personal tokens, deploy keys and secrets the person touched |
+| Before last day | Engineering manager | Transfer repository admin rights and move automation to team-owned credentials |
+| Last day | Org owner | Remove from the org, or deprovision in the identity provider. Remove outside collaborator access if relevant. |
+| Last day | Org owner | Review active fine-grained tokens, revoke linked SAML credentials if used |
+| Within 3 days | Security or org owner | Delete or replace deploy keys, rotate secrets the person could see |
+| Within 1 week | IT | Confirm device is returned and local clones are deleted |
+| Next billing cycle | Finance or IT | Confirm the license count dropped |
 
-For the wider IT picture beyond GitHub, pair this with our [IT offboarding checklist](/blog/it-offboarding-checklist) and the guide to [removing employee access from SaaS applications](/blog/remove-employee-access-saas-applications).
+For wider context, the [IT offboarding checklist](/blog/it-offboarding-checklist) covers the rest of the accounts and devices, and [removing access from SaaS applications](/blog/remove-employee-access-saas-applications) covers the tools beyond GitHub.
 
 ## How to prove it was done
 
-Auditors and your own security team will ask the same questions: who removed the account, when, and what happened to the secrets? GitHub will not hold your internal checklist. You need a record outside it.
+Auditors, customers and your own security team may ask later whether a former developer still had access. A chat message saying "done" is weak evidence. A record is better: which tool, what was removed, who did it, when, and a note about anything that needed a separate fix, such as a rotated deploy key.
 
-OffboardSet can serve as that record. Its access-revocation tracker (Starter plan and above) lets you list your own tools, GitHub included, and mark each one pending, revoked or not applicable for every departure, with who did it, when, and a note. Overdue alerts and an audit trail show what is still open. To be clear, OffboardSet does not connect to GitHub or remove anyone for you. An org owner does the GitHub work, then you track and confirm it. Role-based checklist templates let you assign owners and deadlines counted back from the last working day. See [pricing](/pricing) for plan details.
-
-For more on keeping that evidence, read about [records and audit trails in offboarding](/blog/employee-offboarding-compliance-records-audit-trails) and the general [employee offboarding checklist](/blog/employee-offboarding-checklist).
+OffboardSet is built for this part. It is a tracker, not an automation tool. Each company lists its own tools (GitHub is one of the setup presets), and for every departure each tool is marked pending, revoked or not applicable, with who revoked it, when, and a note. The removal itself still happens in GitHub, done by an org owner. OffboardSet tracks and confirms it, and overdue alerts show what is still open. Access tracking starts on the Starter plan, and the details are on the [pricing page](/pricing). For why a time-stamped record matters, read [offboarding compliance records and audit trails](/blog/employee-offboarding-compliance-records-audit-trails).
 
 ## FAQs
 
-### Does removing someone from the org delete their GitHub account?
+### Does removing someone from the org revoke their personal access tokens and SSH keys?
 
-No, not for personal accounts. The person keeps their own GitHub account and can still use GitHub generally, as [GitHub's offboarding documentation](https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding) explains. With Enterprise Managed Users, the account is suspended through the identity provider, and GitHub says a managed user account cannot be removed from the enterprise completely. Their commits, issues and pull requests stay in your repositories either way.
+GitHub's offboarding page says that after removal, personal access tokens, SSH keys and app authorizations can no longer be used to access your enterprise's and organizations' resources, and that access returns if the user is re-added. It does not say the keys or tokens are deleted. Review fine-grained tokens anyway, since SSH keys created by a revoked fine-grained token continue to work.
 
-### Do their personal access tokens and SSH keys stop working?
+### Do deploy keys stop working when the person who added them leaves?
 
-On GitHub Enterprise Cloud, GitHub says personal access tokens, SSH keys and app authorizations stop working for enterprise and organization resources once the user is removed or suspended, per its [offboarding concepts page](https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/user-offboarding). We did not verify the same behavior on other plans. Check your plan's documentation, and still review deploy keys and secrets, which are separate.
+No. [GitHub's deploy key documentation](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys) says a deploy key stays active when its creator is removed, because it is tied to the repository and not to the user. Deploy keys also have no expiry date. List the keys on every repository the person administered, then delete or replace any that are not clearly needed.
 
-### Do deploy keys stop when the person leaves?
+### Can an org owner revoke a departing employee's classic personal access token?
 
-No. [GitHub's deploy key documentation](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys) says a deploy key is attached to the repository, not to a person, and stays active if its creator is removed. Review the deploy keys on every repository the leaver administered, delete the ones you do not need, and replace the rest with keys your team controls.
+Not in the organization token review screen. GitHub says owners can only view and revoke fine-grained tokens there. Unless the organization restricts classic tokens, a classic token can access organization resources until it expires. Restrict classic tokens as a policy, and rely on removal from the organization to cut off access to your resources.
 
 ### Can I restore a removed member?
 
-Yes, within a window. GitHub keeps membership data for three months, and [reinviting the person in that time restores their data and any private forks they owned](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization). After that, treat them as a new member. If you reinstate someone, review their access deliberately instead of restoring everything by default.
+Yes, within a window. GitHub saves a removed member's membership data for three months. If you re-invite them in that time, you can restore their data and any private forks they owned. Re-adding a user on an enterprise also restores the access of their existing tokens, keys and app authorizations, so treat any re-invite as a new access review.
 
-### Does removing a member reduce my GitHub bill?
+### What happens to their commits and pull requests?
 
-Not automatically on volume-license billing. [GitHub states](https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization) that removal does not reduce the paid license count, and you must follow the plan downgrade steps. On Enterprise Cloud, license use stops but the bill may only change at the next billing cycle. Compare the invoice with your seat list after that cycle.
+They stay. GitHub says a user's commits, issues, pull requests and comments are retained in organization-owned repositories. With Enterprise Managed Users, the username is obfuscated. The person's personal account, if they have one, remains theirs, and they can still sign in to GitHub for non-enterprise use.
