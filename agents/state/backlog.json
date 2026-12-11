@@ -147,23 +147,33 @@
     },
     {
       "id": "b15",
-      "slug": "okta-or-entra-id-offboarding-checklist",
-      "primary_keyword": "identity provider offboarding checklist",
-      "type": "how-to",
-      "priority": 2,
+      "slug": "offboarding-checklist-for-engineers",
+      "primary_keyword": "offboarding checklist for engineers",
+      "type": "checklist",
+      "priority": 3,
       "review": "none",
       "status": "queued",
-      "angle": "IdP-first deprovisioning using official Okta and Microsoft Learn docs; pairs with the GitHub EMU/SCIM point."
+      "angle": "Cloud, GitHub, secrets and SSH with AWS/GCP official docs; keep distinct from b05."
     },
     {
       "id": "b16",
-      "slug": "offboarding-api-keys-and-shared-credentials",
-      "primary_keyword": "rotate shared passwords api keys when employee leaves",
+      "slug": "shared-accounts-and-service-credentials-offboarding",
+      "primary_keyword": "shared accounts offboarding",
       "type": "how-to",
       "priority": 3,
       "review": "none",
       "status": "queued",
-      "angle": "Rotating shared passwords, service accounts and tokens; needs vendor primary sources."
+      "angle": "Rotating shared logins, API keys and service accounts when someone leaves, vendor docs per tool."
+    },
+    {
+      "id": "b17",
+      "slug": "offboarding-access-review-audit-evidence",
+      "primary_keyword": "offboarding access review evidence",
+      "type": "guide",
+      "priority": 3,
+      "review": "none",
+      "status": "queued",
+      "angle": "What to record to prove access removal; check overlap with the audit-trails post."
     }
   ]
 }
