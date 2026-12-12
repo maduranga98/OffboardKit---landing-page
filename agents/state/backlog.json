@@ -41,7 +41,7 @@
       "type": "how-to",
       "priority": 1,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Deactivate vs delete, channel and workflow ownership, app tokens, data export, verified against Slack's help center.",
       "post_file": "content/agent-posts/slack-offboarding-checklist.md"
     },
@@ -52,7 +52,7 @@
       "type": "how-to",
       "priority": 2,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Org removal, personal access tokens, SSH and deploy keys, repo and Actions secrets ownership, verified against GitHub docs.",
       "post_file": "content/agent-posts/github-offboarding-checklist.md"
     },
@@ -103,8 +103,9 @@
       "type": "template",
       "priority": 2,
       "review": "none",
-      "status": "queued",
-      "angle": "How to build a working offboarding tracker in Sheets, where it breaks down, and when to move to software."
+      "status": "drafted",
+      "angle": "How to build a working offboarding tracker in Sheets, where it breaks down, and when to move to software.",
+      "post_file": "content/agent-posts/offboarding-checklist-google-sheets-template.md"
     },
     {
       "id": "b11",
