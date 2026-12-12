@@ -164,8 +164,9 @@
       "type": "how-to",
       "priority": 3,
       "review": "none",
-      "status": "queued",
-      "angle": "Rotating shared logins, API keys and service accounts when someone leaves, vendor docs per tool."
+      "status": "drafted",
+      "angle": "Rotating shared logins, API keys and service accounts when someone leaves, vendor docs per tool.",
+      "post_file": "content/agent-posts/shared-accounts-and-service-credentials-offboarding.md"
     },
     {
       "id": "b17",
