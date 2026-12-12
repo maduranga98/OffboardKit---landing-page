@@ -103,8 +103,9 @@
       "type": "template",
       "priority": 2,
       "review": "none",
-      "status": "queued",
-      "angle": "How to build a working offboarding tracker in Sheets, where it breaks down, and when to move to software."
+      "status": "drafted",
+      "angle": "How to build a working offboarding tracker in Sheets, where it breaks down, and when to move to software.",
+      "post_file": "content/agent-posts/offboarding-checklist-google-sheets-template.md"
     },
     {
       "id": "b11",
