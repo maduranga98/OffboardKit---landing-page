@@ -11,3 +11,5 @@ Agents add a line here when they need a fact they must not guess (product featur
 
 - [ ] (human, not an agent question) The pricing page says "Access revocation (10 integrations)" and the homepage FAQ says "across 10 integrations", but the product has no integrations. Consider rewording the site copy so the articles and the site agree.
 - [ ] What does the Growth-plan Slack webhook actually send (events, format)? The setting exists in the app but no sending code was found. Until answered, articles will not describe Slack notifications.
+
+- 2026-12-12: Can we publish a view-only Google Sheet copy of the offboarding tracker from the Sheets post? (Readers may expect a download.) Also: `src/data/content.ts` line 651 claims software "triggers access revocation automatically", which conflicts with product-facts.md.
