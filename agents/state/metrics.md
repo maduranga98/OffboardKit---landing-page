@@ -192,3 +192,19 @@ Caveat: 9,475 impressions shows where visibility concentrates, but 13 clicks can
 **Recommendation.** A human should apply the Workday and Lumos title and intro changes (proposed in four consecutive reports, with no change in the data), and the next agent post should wait until Slack and GitHub drafts have shown any impressions.
 
 Caveat: 15 clicks is noise for CTR. Stuck: workday/lumos pages still show 0 clicks on roughly 4,500 impressions at positions 6-12.
+
+## 2026-12-12 (GSC 2026-11-13 to 2026-12-10)
+
+**Totals and trend.** 14 clicks, 9,597 impressions. First 14 days (Nov 13-26): 9 clicks, 5,219 impressions. Last 14 (Nov 27-Dec 10): 5 clicks, 4,378 impressions. Impressions down 16%; clicks too few to read. Window overlaps the 12-11 report by 27 of 28 days.
+
+**Working.** Only incidental clicks: knowledge-transfer-template 3 (pos 37.9), employee-hardware-return-process 2 (pos 19.7), employee-offboarding-process 2 (pos 45.2), then 1 each on homepage, boomerang (pos 7.1), cost-of-bad-offboarding, compliance-records, policy-template, enboarder-alternatives (pos 4.3) and google-workspace-offboarding-checklist (47 imp, pos 8.3). No query row has a click.
+
+**Stuck.** Impressions without clicks: workday-alternatives 2,624 (pos 12.9), best-employee-offboarding-software 1,575 (pos 57.9), lumos-alternatives 926 (pos 9.9), 0 clicks each. Title and description fixes for the Workday and Lumos pages have now been proposed in five reports; the data shows no change.
+
+**New post topic from striking distance?** No. Every striking-distance row sits on an existing page: workday-alternatives, lumos-alternatives, it-offboarding-checklist, knowledge-transfer-template, remote-access post, the /blog index, the homepage, or the exit-interview-software landing page. Nothing is unserved. Slack, GitHub, Sheets template and shared-accounts agent posts have no rows (drafted or too new), and no query names those topics. Writing more posts now is not data-backed.
+
+**Cannibalization.** "offboarding software" and "best offboarding software": best-employee-offboarding-software plus homepage (plus /blog or choose-offboarding-workflow-software). "it offboarding checklist": employee-offboarding-checklist (67.1) and it-offboarding-checklist (39.5).
+
+**Recommendation.** A human should apply the workday-alternatives and lumos-alternatives title and description changes and confirm the live snippets, before any new post.
+
+Caveat: 14 clicks is noise; overlapping windows are not independent samples.

@@ -10,7 +10,7 @@
       "priority": 3,
       "review": "none",
       "status": "queued",
-      "angle": "Ready-to-send emails: resignation acknowledgement, team announcement, client handover, IT notice, last-day thank-you. Researcher: as a pure template list it lost three runs (crowded, no sources); reframe as an offboarding communication plan by audience and day."
+      "angle": "Ready-to-send emails: resignation acknowledgement, team announcement, client handover, IT notice, last-day thank-you. Researcher: as a pure template list it lost three runs (crowded, no sources); reframe as an offboarding communication plan by audience and day. Researcher 2026-12-12: no official sources; park unless reframed with sources."
     },
     {
       "id": "b02",
@@ -103,7 +103,7 @@
       "type": "template",
       "priority": 2,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "How to build a working offboarding tracker in Sheets, where it breaks down, and when to move to software.",
       "post_file": "content/agent-posts/offboarding-checklist-google-sheets-template.md"
     },
@@ -155,7 +155,7 @@
       "priority": 3,
       "review": "none",
       "status": "queued",
-      "angle": "Cloud, GitHub, secrets and SSH with AWS/GCP official docs; keep distinct from b05."
+      "angle": "Cloud, GitHub, secrets and SSH with AWS/GCP official docs; keep distinct from b05. Researcher 2026-12-12: mostly rewords b05/b16; revisit only if rescoped to SSH/hosts, Kubernetes, databases, on-call with official docs."
     },
     {
       "id": "b16",
@@ -164,7 +164,7 @@
       "type": "how-to",
       "priority": 3,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Rotating shared logins, API keys and service accounts when someone leaves, vendor docs per tool.",
       "post_file": "content/agent-posts/shared-accounts-and-service-credentials-offboarding.md"
     },
@@ -175,8 +175,9 @@
       "type": "guide",
       "priority": 3,
       "review": "none",
-      "status": "queued",
-      "angle": "What to record to prove access removal; check overlap with the audit-trails post."
+      "status": "drafted",
+      "angle": "What to record to prove access removal; check overlap with the audit-trails post.",
+      "post_file": "content/agent-posts/offboarding-access-review-audit-evidence.md"
     }
   ]
 }
