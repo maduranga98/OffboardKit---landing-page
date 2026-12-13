@@ -208,3 +208,21 @@ Caveat: 15 clicks is noise for CTR. Stuck: workday/lumos pages still show 0 clic
 **Recommendation.** A human should apply the workday-alternatives and lumos-alternatives title and description changes and confirm the live snippets, before any new post.
 
 Caveat: 14 clicks is noise; overlapping windows are not independent samples.
+
+## 2026-12-13 (GSC 2026-11-14 to 2026-12-11)
+
+**Totals and trend.** 13 clicks, 9,185 impressions. First 14 days (Nov 14-27): 8 clicks, 4,903 impressions. Last 14 (Nov 28-Dec 11): 5 clicks, 4,282 impressions. Impressions down 13%; clicks too few to read. Window overlaps the 12-12 report by 27 of 28 days.
+
+**Working (incidental).** knowledge-transfer-template 3 (pos 37.8), employee-hardware-return-process 2 (pos 19.9), employee-offboarding-process 2 (pos 45.2), then 1 each: homepage, boomerang (pos 7.1), compliance-records (pos 11.5), policy-template, enboarder-alternatives (pos 5), google-workspace-offboarding-checklist (60 imp, pos 7.7, only agent post with a click). No query row has a click. cost-of-bad-employee-offboarding lost its click (9 imp, pos 4.1).
+
+**Stuck.** 0 clicks on: workday-alternatives 2,328 imp (pos 13.4), best-employee-offboarding-software 1,551 (pos 58.7), lumos-alternatives 771 (pos 10.8), employee-offboarding-checklist 491 (pos 61.6), exit-interview-questions 500 (pos 30.4), bamboohr-alternatives 218 (pos 65.2). Title/description fixes for Workday and Lumos proposed in six reports, no visible change.
+
+**Agent posts.** google-workspace 60 imp; microsoft-365 12 imp (pos 18.3). Slack, GitHub, access-review-audit-evidence, shared-accounts and Sheets-template posts have no page rows (new or not yet indexed).
+
+**Unserved queries worth a post.** None. All rows land on an existing page. Closest small signals, each under 25 imp: "client knowledge handoff" (20, pos 92.7), "exit interview questions australia" (11), "kronos alternative" (7), "workboard alternatives" (10). Too small to act on. Several long queries (e.g. Onwards HR vs People Plan comparison) look like AI-prompt traffic, not search demand.
+
+**Cannibalization.** "offboarding software" and "best offboarding software": best-employee-offboarding-software, homepage, /blog, choose-offboarding-workflow-software. "it offboarding checklist": employee-offboarding-checklist (66.7) and it-offboarding-checklist (38.3). "offboarding system": best-employee-offboarding-software and offboarding-remote-employees.
+
+**Recommendation.** A human should apply the workday-alternatives and lumos-alternatives title and description changes; no new post is data-backed.
+
+Caveat: 13 clicks is noise; windows overlap.
