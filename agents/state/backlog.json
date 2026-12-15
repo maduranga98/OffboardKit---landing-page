@@ -63,8 +63,8 @@
       "type": "checklist",
       "priority": 2,
       "review": "none",
-      "status": "queued",
-      "angle": "What a line manager owns from notice to day 30, and what to hand to HR and IT. Researcher 2026-12-14: defer, crowded and no primary sources."
+      "status": "parked",
+      "angle": "What a line manager owns from notice to day 30, and what to hand to HR and IT. Parked 2026-12-13: crowded, no primary sources, overlaps existing posts."
     },
     {
       "id": "b07",
@@ -73,8 +73,9 @@
       "type": "guide",
       "priority": 2,
       "review": "legal",
-      "status": "queued",
-      "angle": "UK final pay, holiday pay, P45, notice and records, using gov.uk and Acas as sources."
+      "status": "drafted",
+      "angle": "UK final pay, holiday pay, P45, notice and records, using gov.uk and Acas as sources.",
+      "post_file": "content/agent-posts/employee-offboarding-uk.md"
     },
     {
       "id": "b08",
@@ -144,8 +145,8 @@
       "type": "comparison",
       "priority": 3,
       "review": "none",
-      "status": "queued",
-      "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures."
+      "status": "parked",
+      "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures. Parked 2026-12-13: Gusto searchers want payroll, intent mismatch."
     },
     {
       "id": "b15",
