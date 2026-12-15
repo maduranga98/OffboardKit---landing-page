@@ -46,3 +46,9 @@ Entry format:
 **Decision:** Ship b07 `employee-offboarding-uk` (UK is a target market, official sources, duty-vs-good-practice angle). `review: legal`. Reconciled b17 to published.
 **Rejected:** b06 manager checklist (crowded, no sources), b14 gusto-alternatives (payroll intent), b13 hibob-alternatives (not researched, low information gain), b01 and b15 (unchanged).
 **Result:** Draft (about 2,400 words) fact-checked, verdict pass. Fact-checker softened three inferred labels (FPS "required", Acas final pay date "should", ICO retention) to match source wording. NEEDS HUMAN LEGAL SIGN-OFF before merge: re-verify gov.uk, Acas and ICO pages; Northern Ireland out of scope. Next: b08 Australia (legal) or b12 after human review of this one.
+
+## 2026-12-15 evening
+**Standup:** Not run. The weekly cap decided it before any research was needed. Agent posts dated in the last 7 days (Dec 9 to 15): 6 (Sheets and shared-accounts Dec 11, audit evidence Dec 12, UK Dec 13, Atlassian Dec 14, Jira/Confluence Dec 15), against a cap of 5. GSC (2026-11-16 to 12-13): 13 clicks, 8,379 impressions; no new signal that would justify breaking the cap.
+**Decision:** Ship nothing this run. The cap is already exceeded, and recent posts have no index data yet. Reconciled b18 to published.
+**Rejected:** b08 Australia, b12 GDPR, b11 layoffs (all legal, need human sign-off on the UK post first); b19 Salesforce and b20 IdP (need an official-docs source pass); b13, b15, b01 (unchanged weak cases).
+**Result:** No new post. Gate failed on the weekly cap (6 vs 5) and the Dec 15 `atlassian-jira-confluence-offboarding-checklist` duplicated the Dec 14 `atlassian-offboarding-checklist` (same Jira/Confluence deactivate-vs-delete intent). Moved the Dec 15 draft to `agents/state/rejected/` (not deleted; a human can restore it if preferred). The UK post still needs human legal sign-off. Next run: wait for the cap window to clear, then b19 or b20 after a source pass.

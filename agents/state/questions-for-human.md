@@ -13,3 +13,4 @@ Agents add a line here when they need a fact they must not guess (product featur
 - [ ] What does the Growth-plan Slack webhook actually send (events, format)? The setting exists in the app but no sending code was found. Until answered, articles will not describe Slack notifications.
 
 - 2026-12-12: Can we publish a view-only Google Sheet copy of the offboarding tracker from the Sheets post? (Readers may expect a download.) Also: `src/data/content.ts` line 651 claims software "triggers access revocation automatically", which conflicts with product-facts.md.
+- 2026-12-15: The duplicate Dec 15 Atlassian post was moved to agents/state/rejected/ (cap and cannibalization). Restore it only if you prefer it over atlassian-offboarding-checklist.
