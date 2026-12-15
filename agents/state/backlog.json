@@ -136,7 +136,7 @@
       "priority": 3,
       "review": "none",
       "status": "queued",
-      "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures."
+      "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures. Deferred 2026-12-14: HRIS/payroll, official pages not yet opened."
     },
     {
       "id": "b14",
@@ -179,6 +179,37 @@
       "status": "published",
       "angle": "What to record to prove access removal; check overlap with the audit-trails post.",
       "post_file": "content/agent-posts/offboarding-access-review-audit-evidence.md"
+    },
+    {
+      "id": "b18",
+      "slug": "atlassian-offboarding-checklist",
+      "primary_keyword": "atlassian offboarding checklist",
+      "type": "how-to",
+      "priority": 1,
+      "review": "none",
+      "status": "drafted",
+      "angle": "Deactivate vs delete vs remove for Jira/Confluence, IdP and group traps, verified against Atlassian support docs.",
+      "post_file": "content/agent-posts/atlassian-offboarding-checklist.md"
+    },
+    {
+      "id": "b19",
+      "slug": "salesforce-offboarding-checklist",
+      "primary_keyword": "salesforce offboarding checklist",
+      "type": "how-to",
+      "priority": 2,
+      "review": "none",
+      "status": "queued",
+      "angle": "Freeze vs deactivate, record ownership. Official Salesforce Help pages could not be fetched on 2026-12-14; needs a source pass."
+    },
+    {
+      "id": "b20",
+      "slug": "okta-entra-idp-offboarding-checklist",
+      "primary_keyword": "identity provider offboarding checklist",
+      "type": "how-to",
+      "priority": 2,
+      "review": "none",
+      "status": "queued",
+      "angle": "IdP-first deprovisioning (Okta/Entra ID); needs an official-docs source pass."
     }
   ]
 }
