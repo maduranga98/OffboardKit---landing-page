@@ -209,25 +209,20 @@ Caveat: 15 clicks is noise for CTR. Stuck: workday/lumos pages still show 0 clic
 
 Caveat: 14 clicks is noise; overlapping windows are not independent samples.
 
-## 2026-12-15 (GSC 2026-11-16 to 2026-12-13)
+## 2026-12-13 (GSC 2026-11-14 to 2026-12-11)
 
-**Totals and trend.** 13 clicks, 8,379 impressions. First 14 days (Nov 16-29): 8 clicks, 3,980 impressions. Last 14 (Nov 30-Dec 13): 5 clicks, 4,399 impressions. Impressions up about 10% (the Nov 12-16 spike has rolled out of the window); clicks too few to read. Windows overlap earlier reports.
+**Totals and trend.** 13 clicks, 9,185 impressions. First 14 days (Nov 14-27): 8 clicks, 4,903 impressions. Last 14 (Nov 28-Dec 11): 5 clicks, 4,282 impressions. Impressions down 13%; clicks too few to read. Window overlaps the 12-12 report by 27 of 28 days.
 
-**Working (incidental).** knowledge-transfer-template 3 (pos 39.4), employee-hardware-return-process 2 (pos 19.1), employee-offboarding-process 2 (pos 44.7), then 1 each: homepage, boomerang (pos 7.4), compliance-records (pos 13), policy-template, enboarder-alternatives (28 imp, pos 7.6), google-workspace-offboarding-checklist (68 imp, pos 8.6). No query row has a click. Agent posts: google-workspace up from 47 to 68 imp; microsoft-365 25 imp, pos 35.4; slack, github, sheets, shared-accounts and access-review posts have no rows.
+**Working (incidental).** knowledge-transfer-template 3 (pos 37.8), employee-hardware-return-process 2 (pos 19.9), employee-offboarding-process 2 (pos 45.2), then 1 each: homepage, boomerang (pos 7.1), compliance-records (pos 11.5), policy-template, enboarder-alternatives (pos 5), google-workspace-offboarding-checklist (60 imp, pos 7.7, only agent post with a click). No query row has a click. cost-of-bad-employee-offboarding lost its click (9 imp, pos 4.1).
 
-**Stuck (0 clicks).** best-employee-offboarding-software 1,568 imp (pos 60.9), workday-alternatives 1,618 (pos 15.4), employee-offboarding-checklist 547 (pos 62.4), exit-interview-questions 549 (pos 31.4), lumos-alternatives 429 (pos 15.1), pricing 182 (pos 8.1). workday-alternatives has slipped from pos 12.9 to 15.4. Title fixes proposed in six reports; no visible change.
+**Stuck.** 0 clicks on: workday-alternatives 2,328 imp (pos 13.4), best-employee-offboarding-software 1,551 (pos 58.7), lumos-alternatives 771 (pos 10.8), employee-offboarding-checklist 491 (pos 61.6), exit-interview-questions 500 (pos 30.4), bamboohr-alternatives 218 (pos 65.2). Title/description fixes for Workday and Lumos proposed in six reports, no visible change.
 
-**Striking distance, actions.** workday cluster ("workday alternatives" 568 imp pos 14.3; "workday competitors" 260, 16.3; "workday alternative" 198, 15.3): exact phrases in intro and H2s, comparison table, FAQs. "workday competitors for mid-market" (87, 8.4) and "under 1,000 employees" (45, 9.6): FAQs. "exit interview software" (71, 25.9): strengthen intro. "lumos alternatives" (41, 14.6): H2. "it offboarding" (39, 24.6): overview section, link Google Workspace and Microsoft 365 posts. "knowledge transfer checklist" (31, 29.8): add as H2. "offboarding system" (28, 26.4): heading on best-employee-offboarding-software.
+**Agent posts.** google-workspace 60 imp; microsoft-365 12 imp (pos 18.3). Slack, GitHub, access-review-audit-evidence, shared-accounts and Sheets-template posts have no page rows (new or not yet indexed).
 
-**Weak titles (human applies).**
-- lumos-alternatives ("lumos.com alternatives" 191 imp, pos 7.3). seo_title: "Lumos Alternatives for Offboarding (Compared)". Description: "Compare Lumos alternatives for offboarding and access removal and see which fits your team size."
-- workday-alternatives ("workday blog alternatives" 104, pos 9.1; mid-market 87, pos 8.4). seo_title: "Workday Alternatives for Mid-Market Teams". Description: "Compare Workday alternatives and competitors for mid-market companies without enterprise HR overhead."
-- Homepage "offboard" (69 imp, pos 8.9): leave.
+**Unserved queries worth a post.** None. All rows land on an existing page. Closest small signals, each under 25 imp: "client knowledge handoff" (20, pos 92.7), "exit interview questions australia" (11), "kronos alternative" (7), "workboard alternatives" (10). Too small to act on. Several long queries (e.g. Onwards HR vs People Plan comparison) look like AI-prompt traffic, not search demand.
 
-**Queries not served by an existing post (all tiny).** "kronos alternative" 7 imp, pos 85.9 (lands on lumos-alternatives; no Kronos content). "what are the alternatives to resignation letters ... pricing" 36 imp across pricing (pos 2.5-6.2) and best-employee-offboarding-software: no resignation-letter content. "workday vervangen voor middelgrote bedrijven" (Dutch, 8 imp, pos 5.6): English page only. Too small to justify posts. Everything else maps to an existing page.
+**Cannibalization.** "offboarding software" and "best offboarding software": best-employee-offboarding-software, homepage, /blog, choose-offboarding-workflow-software. "it offboarding checklist": employee-offboarding-checklist (66.7) and it-offboarding-checklist (38.3). "offboarding system": best-employee-offboarding-software and offboarding-remote-employees.
 
-**Cannibalization.** "offboarding software": best-employee-offboarding-software (81.8), homepage (65), choose-offboarding-workflow-software (63.3). "best offboarding software": best-employee (37), homepage (36.1), /blog (32.8), exit-interview-software (80.3). "employee offboarding software": best-employee, homepage, choose-workflow. "it offboarding checklist": employee-offboarding-checklist (66.4) and it-offboarding-checklist (37.5). "offboarding system": best-employee (26.4), remote-employees (57.2). "top offboarding platforms for coordinating hr, legal, payroll, and finance": best-employee and employee-offboarding-workflow.
+**Recommendation.** A human should apply the workday-alternatives and lumos-alternatives title and description changes; no new post is data-backed.
 
-**Recommendation.** A human should apply the workday-alternatives and lumos-alternatives title and description changes, then consolidate internal links to best-employee-offboarding-software.
-
-Caveat: 13 clicks is noise; overlapping windows are not independent.
+Caveat: 13 clicks is noise; windows overlap.

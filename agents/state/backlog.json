@@ -63,8 +63,8 @@
       "type": "checklist",
       "priority": 2,
       "review": "none",
-      "status": "queued",
-      "angle": "What a line manager owns from notice to day 30, and what to hand to HR and IT. Researcher 2026-12-15: still crowded, no primary sources."
+      "status": "parked",
+      "angle": "What a line manager owns from notice to day 30, and what to hand to HR and IT. Parked 2026-12-13: crowded, no primary sources, overlaps existing posts."
     },
     {
       "id": "b07",
@@ -73,8 +73,9 @@
       "type": "guide",
       "priority": 2,
       "review": "legal",
-      "status": "queued",
-      "angle": "UK final pay, holiday pay, P45, notice and records, using gov.uk and Acas as sources."
+      "status": "drafted",
+      "angle": "UK final pay, holiday pay, P45, notice and records, using gov.uk and Acas as sources.",
+      "post_file": "content/agent-posts/employee-offboarding-uk.md"
     },
     {
       "id": "b08",
@@ -135,7 +136,7 @@
       "priority": 3,
       "review": "none",
       "status": "queued",
-      "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures. Researcher 2026-12-15: sponsored SERP, no opened hibob.com pages; keep queued/low."
+      "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures. Deferred 2026-12-14: HRIS/payroll, official pages not yet opened."
     },
     {
       "id": "b14",
@@ -144,8 +145,8 @@
       "type": "comparison",
       "priority": 3,
       "review": "none",
-      "status": "queued",
-      "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures."
+      "status": "parked",
+      "angle": "Same format as the existing alternatives posts. Competitor facts only from official pages, no competitor price figures. Parked 2026-12-13: Gusto searchers want payroll, intent mismatch."
     },
     {
       "id": "b15",
@@ -181,14 +182,14 @@
     },
     {
       "id": "b18",
-      "slug": "atlassian-jira-confluence-offboarding-checklist",
-      "primary_keyword": "jira offboarding checklist",
+      "slug": "atlassian-offboarding-checklist",
+      "primary_keyword": "atlassian offboarding checklist",
       "type": "how-to",
       "priority": 1,
       "review": "none",
       "status": "drafted",
-      "angle": "Deactivate vs delete, API tokens surviving deactivation, reassigning issues and automation, from Atlassian support docs.",
-      "post_file": "content/agent-posts/atlassian-jira-confluence-offboarding-checklist.md"
+      "angle": "Deactivate vs delete vs remove for Jira/Confluence, IdP and group traps, verified against Atlassian support docs.",
+      "post_file": "content/agent-posts/atlassian-offboarding-checklist.md"
     },
     {
       "id": "b19",
@@ -198,27 +199,17 @@
       "priority": 2,
       "review": "none",
       "status": "queued",
-      "angle": "Freeze, reassign records/approvals/queues, deactivate (users cannot be deleted). Needs a source pass: Salesforce Help pages did not load for the researcher 2026-12-15."
+      "angle": "Freeze vs deactivate, record ownership. Official Salesforce Help pages could not be fetched on 2026-12-14; needs a source pass."
     },
     {
       "id": "b20",
-      "slug": "okta-entra-sso-offboarding-deprovisioning",
-      "primary_keyword": "sso deprovisioning offboarding",
+      "slug": "okta-entra-idp-offboarding-checklist",
+      "primary_keyword": "identity provider offboarding checklist",
       "type": "how-to",
-      "priority": 3,
+      "priority": 2,
       "review": "none",
       "status": "queued",
-      "angle": "SSO/SCIM deprovisioning and what disabling the IdP account leaves working. Needs Okta and Entra docs; overlaps remove-employee-access-saas-applications."
-    },
-    {
-      "id": "b21",
-      "slug": "hubspot-offboarding-checklist",
-      "primary_keyword": "hubspot offboarding checklist",
-      "type": "how-to",
-      "priority": 3,
-      "review": "none",
-      "status": "queued",
-      "angle": "Vendor-doc how-to in the same format; source pass pending (zoom is an alternative)."
+      "angle": "IdP-first deprovisioning (Okta/Entra ID); needs an official-docs source pass."
     }
   ]
 }
