@@ -187,7 +187,7 @@
       "type": "how-to",
       "priority": 1,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Deactivate vs delete vs remove for Jira/Confluence, IdP and group traps, verified against Atlassian support docs.",
       "post_file": "content/agent-posts/atlassian-offboarding-checklist.md"
     },
