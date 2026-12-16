@@ -73,7 +73,7 @@
       "type": "guide",
       "priority": 2,
       "review": "legal",
-      "status": "drafted",
+      "status": "published",
       "angle": "UK final pay, holiday pay, P45, notice and records, using gov.uk and Acas as sources.",
       "post_file": "content/agent-posts/employee-offboarding-uk.md"
     },
@@ -187,7 +187,7 @@
       "type": "how-to",
       "priority": 1,
       "review": "none",
-      "status": "drafted",
+      "status": "published",
       "angle": "Deactivate vs delete vs remove for Jira/Confluence, IdP and group traps, verified against Atlassian support docs.",
       "post_file": "content/agent-posts/atlassian-offboarding-checklist.md"
     },

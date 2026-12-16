@@ -46,3 +46,9 @@ Entry format:
 **Decision:** Ship b07 `employee-offboarding-uk` (UK is a target market, official sources, duty-vs-good-practice angle). `review: legal`. Reconciled b17 to published.
 **Rejected:** b06 manager checklist (crowded, no sources), b14 gusto-alternatives (payroll intent), b13 hibob-alternatives (not researched, low information gain), b01 and b15 (unchanged).
 **Result:** Draft (about 2,400 words) fact-checked, verdict pass. Fact-checker softened three inferred labels (FPS "required", Acas final pay date "should", ICO retention) to match source wording. NEEDS HUMAN LEGAL SIGN-OFF before merge: re-verify gov.uk, Acas and ICO pages; Northern Ireland out of scope. Next: b08 Australia (legal) or b12 after human review of this one.
+
+## 2026-12-16 morning
+**Standup:** Not run: the weekly cap decided it. Agent posts dated Dec 11 (2), 12, 13, 14 and 15 make 6 in the last 7 days, over the cap of 5. Analyst and researcher output would not change that, and recent posts have no index data yet.
+**Decision:** Ship nothing. Found that `atlassian-jira-confluence-offboarding-checklist` (Dec 15, about 2,100 words) duplicates `atlassian-offboarding-checklist` (Dec 14, about 2,700 words, the backlog b18 file): same keyword and intent, so they would cannibalize each other. Moved the shorter duplicate to `agents/state/rejected/` (it passed fact-check; this is a topic call). Reconciled b07 and b18 to published.
+**Rejected:** all queued items, for the cap. b08 Australia, b11, b12 (legal, need human sign-off anyway) and b19/b20 (need a source pass) remain queued.
+**Result:** No new post. The UK post (b07, `review: legal`) is still awaiting human legal sign-off. Human: if you prefer the Dec 15 Atlassian post, swap the files back.
