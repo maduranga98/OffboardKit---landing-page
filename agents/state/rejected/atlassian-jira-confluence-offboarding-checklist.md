@@ -158,5 +158,3 @@ Yes. Atlassian says it stops billing your organization for a deactivated account
 ### What happens to their Confluence pages?
 
 The pages stay. Atlassian says deleting an account does not delete pages, comments or files. The author name becomes "Former user", and the personal space is archived. Any personal data typed into page content remains until you edit it by hand or delete the content or site.
-
-<!-- Moved 2026-12-16 by Entrepreneur: duplicate of atlassian-offboarding-checklist (same intent, shorter). Not a fact-check failure; removed to avoid keyword cannibalization. -->
