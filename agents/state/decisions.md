@@ -52,3 +52,9 @@ Entry format:
 **Decision:** Ship nothing this run. The cap is already exceeded, and recent posts have no index data yet. Reconciled b18 to published.
 **Rejected:** b08 Australia, b12 GDPR, b11 layoffs (all legal, need human sign-off on the UK post first); b19 Salesforce and b20 IdP (need an official-docs source pass); b13, b15, b01 (unchanged weak cases).
 **Result:** No new post. Gate failed on the weekly cap (6 vs 5) and the Dec 15 `atlassian-jira-confluence-offboarding-checklist` duplicated the Dec 14 `atlassian-offboarding-checklist` (same Jira/Confluence deactivate-vs-delete intent). Moved the Dec 15 draft to `agents/state/rejected/` (not deleted; a human can restore it if preferred). The UK post still needs human legal sign-off. Next run: wait for the cap window to clear, then b19 or b20 after a source pass.
+
+## 2026-12-16 evening
+**Standup:** Not run. The weekly cap decided it before research was needed. Agent posts dated Dec 10 to 16: 5 (Sheets and shared-accounts Dec 11, audit evidence Dec 12, UK Dec 13, Atlassian Dec 14), against a cap of 5. No new signal that would justify more volume; recent posts have no index data yet.
+**Decision:** Ship nothing this run. Adding a sixth post would break the weekly cap, and the UK post still awaits human legal sign-off.
+**Rejected:** b08 Australia, b12 GDPR, b11 layoffs (legal, need human sign-off on the UK post first); b19 Salesforce and b20 IdP (need an official-docs source pass); b13, b15, b01 (unchanged weak cases).
+**Result:** No new post. Build and gate pass (9 posts, 4 old warnings on the Sheets post). Next run: once the window clears (Dec 11 posts drop out on Dec 18), consider b19 or b20 after a source pass.
