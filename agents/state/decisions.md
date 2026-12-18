@@ -60,7 +60,7 @@ Entry format:
 **Result:** No new post. Build and gate pass (9 posts, 4 old warnings on the Sheets post). Next run: once the window clears (Dec 11 posts drop out on Dec 18), consider b19 or b20 after a source pass.
 
 ## 2026-12-17 evening
-**Standup:** Not run. The weekly cap decided it before research was needed. Agent posts dated Dec 11 to 17: 5 (Sheets and shared-accounts Dec 11, audit evidence Dec 12, UK Dec 13, Atlassian Dec 14), against a cap of 5. No new signal that would justify more volume; recent posts have no index data yet.
-**Decision:** Ship nothing this run. A sixth post would break the weekly cap, and the UK post still awaits human legal sign-off.
+**Standup:** Not run. The weekly cap decided it before research was needed. Agent posts dated Dec 11 to 17: 5 (Sheets and shared-accounts Dec 11, audit evidence Dec 12, UK Dec 13, Atlassian Dec 14), against a cap of 5. No new signal that would justify more volume.
+**Decision:** Ship nothing this run. A sixth post in the window would break the weekly cap; the Dec 11 posts drop out of the window on Dec 18. The UK post still awaits human legal sign-off.
 **Rejected:** b08 Australia, b12 GDPR, b11 layoffs (legal, need human sign-off on the UK post first); b19 Salesforce and b20 IdP (need an official-docs source pass); b13, b15, b01 (unchanged weak cases).
-**Result:** No new post. Next run: the Dec 11 posts drop out of the window on Dec 18, so one slot opens; consider b19 or b20 after a source pass.
+**Result:** No new post. Next run: once the window clears, consider b19 or b20 after an official-docs source pass.
