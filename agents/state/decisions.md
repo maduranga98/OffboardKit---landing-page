@@ -64,3 +64,9 @@ Entry format:
 **Decision:** Ship nothing this run. A sixth post in the window would break the weekly cap; the Dec 11 posts drop out of the window on Dec 18. The UK post still awaits human legal sign-off.
 **Rejected:** b08 Australia, b12 GDPR, b11 layoffs (legal, need human sign-off on the UK post first); b19 Salesforce and b20 IdP (need an official-docs source pass); b13, b15, b01 (unchanged weak cases).
 **Result:** No new post. Next run: once the window clears, consider b19 or b20 after an official-docs source pass.
+
+## 2026-12-19 evening
+**Standup:** Analyst (GSC 2026-11-20 to 12-17): 14 clicks, 8,336 impressions, impressions up 7% in the last 14 days. No unserved query justifies a post; striking distance is Workday/Lumos on hand-written pages (title rewrites still await a human). Researcher compared b20, b19 and b08 and picked b20: four official Okta and Microsoft pages opened. b19 Salesforce Help returns only a JS shell; b08 fairwork.gov.au returned 403. No disagreement; weekly window (Dec 13 to 19) holds 2 posts, cap 5.
+**Decision:** Ship b20 `okta-entra-idp-offboarding-checklist`: IT admin buyer, no overlap with the M365 post (identity layer only), and it leads to the "apps the IdP cannot reach" tracker pitch. `review: none`.
+**Rejected:** b19 Salesforce (sources unfetchable, parked); b08 Australia (legal, official site blocked); b11/b12 (legal, UK post still awaits sign-off); b01, b13, b15 (unchanged).
+**Result:** Draft (about 2,400 words) fact-checked, verdict pass. Fact-checker removed unsourced "reversible" cells, qualified the Universal Logout claim and dropped an inferred group-assignment claim. Gate passes with 4 old warnings on the Sheets post. UK post still needs human legal sign-off.
