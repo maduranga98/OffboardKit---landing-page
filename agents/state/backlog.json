@@ -85,7 +85,7 @@
       "priority": 3,
       "review": "legal",
       "status": "queued",
-      "angle": "Final pay, accrued leave, separation certificate, using Fair Work Ombudsman and ATO as sources."
+      "angle": "Final pay, accrued leave, separation certificate, using Fair Work Ombudsman and ATO as sources. Researcher 2026-12-19: Fair Work pages not opened (timeout/404); revisit after UK sign-off."
     },
     {
       "id": "b09",
@@ -199,7 +199,7 @@
       "priority": 2,
       "review": "none",
       "status": "queued",
-      "angle": "Freeze vs deactivate, record ownership. Official Salesforce Help pages could not be fetched on 2026-12-14; needs a source pass."
+      "angle": "Freeze vs deactivate, record ownership. Official Salesforce Help pages could not be fetched on 2026-12-14; needs a source pass. Re-checked 2026-12-19: Salesforce Help still JS-rendered, unfetchable; needs a human to paste the pages."
     },
     {
       "id": "b20",
@@ -208,8 +208,9 @@
       "type": "how-to",
       "priority": 2,
       "review": "none",
-      "status": "queued",
-      "angle": "IdP-first deprovisioning (Okta/Entra ID); needs an official-docs source pass."
+      "status": "drafted",
+      "angle": "IdP-first deprovisioning (Okta/Entra ID); needs an official-docs source pass.",
+      "post_file": "content/agent-posts/okta-entra-idp-offboarding-checklist.md"
     }
   ]
 }

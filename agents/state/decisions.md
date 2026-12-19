@@ -64,3 +64,9 @@ Entry format:
 **Decision:** Ship nothing this run. A sixth post in the window would break the weekly cap; the Dec 11 posts drop out of the window on Dec 18. The UK post still awaits human legal sign-off.
 **Rejected:** b08 Australia, b12 GDPR, b11 layoffs (legal, need human sign-off on the UK post first); b19 Salesforce and b20 IdP (need an official-docs source pass); b13, b15, b01 (unchanged weak cases).
 **Result:** No new post. Next run: once the window clears, consider b19 or b20 after an official-docs source pass.
+
+## 2026-12-19 evening
+**Standup:** Analyst (GSC 2026-11-20 to 12-17): 14 clicks, 8,336 impressions, flat. No unserved query clears the bar; Workday title rewrite and the best-employee-offboarding-software vs homepage cannibalization are for a human (hand-written posts). Atlassian and UK posts have no rows yet. Researcher compared b20, b19, b08 and picked b20. b19 Salesforce Help is still unfetchable; b08 is legal and Fair Work pages were not opened. No disagreement; the analyst saw no data-backed topic, but the cap allows one (2 agent posts in the last 7 days, cap 5).
+**Decision:** Ship b20 `okta-entra-idp-offboarding-checklist`: IT admin buyer, official Okta and Microsoft Learn docs, fills the gap left by posts that say "deprovision in the IdP first" without explaining how. `review: none`.
+**Rejected:** b19 (sources unfetchable), b08 (legal, UK post unsigned, sources unopened), b01, b13, b15 (unchanged).
+**Result:** Draft (about 2,500 words) fact-checked, verdict pass. Fact-checker re-opened all six sources, removed an unsupported "first step in most IT plans" line and clarified Okta's 30-day deletion runs from user deletion. Next: b19 once a human supplies Salesforce pages; UK post still needs legal sign-off.
